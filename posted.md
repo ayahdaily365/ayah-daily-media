@@ -22,6 +22,12 @@
 | 11:102 Hud | Yasser Al-Dosari | oppressors' end | 2026-11-27 | 2026-11-30 13:30 (YT + Buffer IG/TT/FB) | https://youtube.com/shorts/a_mH6tz9Rc0 | Other notices (check) |
 | 3:173 Ali 'Imran | Hani Ar-Rifai | oppressed/tawakkul | 2026-11-27 | 2026-11-30 20:30 (YT + Buffer IG/TT/FB) | https://youtube.com/shorts/EU7qqzW917Y | Claimed content found at upload (Hani Ar-Rifai) |
 | 9:51 At-Tawbah | Abu Bakr Ash-Shaatree | comfort/qadr | 2026-11-27 | 2026-12-01 07:30 (YT + Buffer IG/TT/FB) | https://youtube.com/shorts/I_N7uLpzAfg | Other notices (check) |
-| 40:51 Ghafir | Muhammad Jibreel | victory for believers | 2026-11-27 | 2026-12-01 13:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/RyNvukFsiYo | Other notices (check) |
+| 40:51 Ghafir | Muhammad Jibreel | victory for believers | 2026-11-27 | 2026-12-01 13:30 (YT + Buffer IG/TT/FB, Buffer added 28 Nov) | https://youtube.com/shorts/RyNvukFsiYo | Other notices (check) |
 
-Next free slot: **2026-12-01 20:30**. Buffer queue: 10 posts per channel (full) as of 27 Nov 22:55 WAT; 3 publish on 28 Nov, so next run has room for 3 per channel. Add `queue/buffer/2026-12-01_2-afternoon_ghafir_40-51.mp4` to Buffer FIRST (Dec 1 13:30, caption in queue/2026-12-01/captions_and_schedule.md), then 2 new videos.
+| 26:61-62 Ash-Shu'ara | Yasser Al-Dosari | comfort/no way out | 2026-11-28 | 2026-12-01 20:30 (YT + Buffer IG/TT/FB) | https://youtube.com/shorts/1Sa2oA1Vbts | Claimed content found at upload (Yasser Al-Dosari) |
+| 21:88 Al-Anbiya | Saad Al-Ghamdi | relief from distress | 2026-11-28 | 2026-12-02 07:30 (YT + Buffer IG/TT/FB) | https://youtube.com/shorts/d2gLqnHwk5E | Claimed content found at upload (Saad Al-Ghamdi) |
+| 22:39 Al-Hajj | Nasser Al-Qatami | oppressed/victory | 2026-11-28 | 2026-12-02 13:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/Ml54SwWtwNw | Claimed content found at upload (Qatami) |
+| 89:11-14 Al-Fajr | Minshawi (Murattal) | oppressors' end | 2026-11-28 | 2026-12-02 20:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/4SnYMtFaS_c | check (checks still running at schedule) |
+| 16:127 An-Nahl | Fares Abbad | patience/comfort | 2026-11-28 | 2026-12-03 07:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/7uyqQUqM_Z0 | Claimed content found at upload (Fares Abbad) |
+
+Next free slot: **2026-12-03 13:30**. Buffer queue: 10 posts per channel (full) as of 28 Nov ~23:45 WAT; 3 publish on 29 Nov, so next run has room for 3 per channel. Add these to Buffer FIRST, in order (captions in queue/2026-12-02/captions_and_schedule.md): `queue/buffer/2026-12-02_2-afternoon_al-hajj_22-39.mp4` (Dec 2 13:30), `queue/buffer/2026-12-02_3-evening_al-fajr_89-11.mp4` (Dec 2 20:30), `queue/buffer/2026-12-03_1-morning_an-nahl_16-127.mp4` (Dec 3 07:30). Then new videos go YouTube-only until Buffer frees up.
