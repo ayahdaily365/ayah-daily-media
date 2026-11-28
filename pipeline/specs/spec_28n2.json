@@ -1,0 +1,37 @@
+{
+ "audio": "a/v2.mp3",
+ "out": "out/v2_al-anbiya_21-88.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:88",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Allah answers the one in darkness.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.7,
+   "ar": "فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ",
+   "en": "So We responded to him and saved him from the distress."
+  },
+  {
+   "start": 6.7,
+   "end": 10.0,
+   "ar": "وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ",
+   "en": "And thus do We save the believers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "i/v2a.jpg",
+   "start": 0.0,
+   "end": 5.0,
+   "move": "in"
+  },
+  {
+   "path": "i/v2b.jpg",
+   "start": 5.0,
+   "end": 40,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "audio": "a/v5.mp3",
+ "out": "out/v5_an-nahl_16-127.mp4",
+ "surah_en": "An-Nahl",
+ "surah_ar": "النحل",
+ "ref": "16:127",
+ "reciter_en": "Fares Abbad",
+ "hook": "When their plots weigh on your heart...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.5,
+   "ar": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ",
+   "en": "And be patient, and your patience is not but through Allah."
+  },
+  {
+   "start": 5.5,
+   "end": 9.05,
+   "ar": "وَلَا تَحْزَنْ عَلَيْهِمْ",
+   "en": "And do not grieve over them"
+  },
+  {
+   "start": 9.05,
+   "end": 14.2,
+   "ar": "وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ",
+   "en": "and do not be in distress over what they conspire."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "i/v5a.jpg",
+   "start": 0.0,
+   "end": 7.1,
+   "move": "in"
+  },
+  {
+   "path": "i/v5b.jpg",
+   "start": 7.1,
+   "end": 40,
+   "move": "out"
+  }
+ ]
+}

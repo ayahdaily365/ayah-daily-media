@@ -1,0 +1,49 @@
+{
+ "audio": "a/v4.mp3",
+ "out": "out/v4_al-fajr_89-11.mp4",
+ "surah_en": "Al-Fajr",
+ "surah_ar": "الفجر",
+ "ref": "89:11-14",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "Every tyrant is being watched.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.75,
+   "ar": "ٱلَّذِينَ طَغَوْا۟ فِى ٱلْبِلَـٰدِ",
+   "en": "All of whom oppressed within the lands"
+  },
+  {
+   "start": 4.75,
+   "end": 9.6,
+   "ar": "فَأَكْثَرُوا۟ فِيهَا ٱلْفَسَادَ",
+   "en": "and increased therein the corruption."
+  },
+  {
+   "start": 9.6,
+   "end": 16.2,
+   "ar": "فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ",
+   "en": "So your Lord poured upon them a scourge of punishment."
+  },
+  {
+   "start": 16.2,
+   "end": 21.8,
+   "ar": "إِنَّ رَبَّكَ لَبِٱلْمِرْصَادِ",
+   "en": "Indeed, your Lord is in observation."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "i/v4a.jpg",
+   "start": 0.0,
+   "end": 10.9,
+   "move": "in"
+  },
+  {
+   "path": "i/v4b.jpg",
+   "start": 10.9,
+   "end": 40,
+   "move": "out"
+  }
+ ]
+}

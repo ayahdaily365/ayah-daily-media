@@ -1,0 +1,37 @@
+{
+ "audio": "a/v3.mp3",
+ "out": "out/v3_al-hajj_22-39.mp4",
+ "surah_en": "Al-Hajj",
+ "surah_ar": "الحج",
+ "ref": "22:39",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "To everyone who was wronged...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.1,
+   "ar": "أُذِنَ لِلَّذِينَ يُقَـٰتَلُونَ بِأَنَّهُمْ ظُلِمُوا۟",
+   "en": "Permission has been given to those who are being fought, because they were wronged."
+  },
+  {
+   "start": 7.1,
+   "end": 13.7,
+   "ar": "وَإِنَّ ٱللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+   "en": "And indeed, Allah is competent to give them victory."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "i/v3a.jpg",
+   "start": 0.0,
+   "end": 6.85,
+   "move": "in"
+  },
+  {
+   "path": "i/v3b.jpg",
+   "start": 6.85,
+   "end": 40,
+   "move": "out"
+  }
+ ]
+}

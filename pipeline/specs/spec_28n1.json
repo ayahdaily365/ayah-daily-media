@@ -1,0 +1,43 @@
+{
+ "audio": "a/v1.mp3",
+ "out": "out/v1_ash-shuara_26-61.mp4",
+ "surah_en": "Ash-Shu'ara",
+ "surah_ar": "الشعراء",
+ "ref": "26:61-62",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "When there seems to be no way out...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.35,
+   "ar": "فَلَمَّا تَرَٰٓءَا ٱلْجَمْعَانِ",
+   "en": "And when the two companies saw one another,"
+  },
+  {
+   "start": 6.35,
+   "end": 10.85,
+   "ar": "قَالَ أَصْحَـٰبُ مُوسَىٰٓ إِنَّا لَمُدْرَكُونَ",
+   "en": "the companions of Moses said, \"Indeed, we are to be overtaken!\""
+  },
+  {
+   "start": 10.85,
+   "end": 17.9,
+   "ar": "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
+   "en": "He said, \"No! Indeed, with me is my Lord; He will guide me.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "i/v1a.jpg",
+   "start": 0.0,
+   "end": 8.95,
+   "move": "in"
+  },
+  {
+   "path": "i/v1b.jpg",
+   "start": 8.95,
+   "end": 40,
+   "move": "out"
+  }
+ ]
+}
