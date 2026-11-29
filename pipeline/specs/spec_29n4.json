@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/015097-98.mp3",
+ "out": "/tmp/w/out/ayah-daily_15-97_al-hijr_shaatree.mp4",
+ "surah_en": "Al-Hijr",
+ "surah_ar": "الحجر",
+ "ref": "15:97-98",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "When their words hurt you...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 9.7,
+   "ar": "وَلَقَدْ نَعْلَمُ أَنَّكَ يَضِيقُ صَدْرُكَ بِمَا يَقُولُونَ",
+   "en": "And We already know that your breast is constrained by what they say."
+  },
+  {
+   "start": 9.7,
+   "end": 18.8,
+   "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَكُن مِّنَ ٱلسَّـٰجِدِينَ",
+   "en": "So exalt Allah with praise of your Lord and be of those who prostrate to Him."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/i8.jpg",
+   "start": 7.9,
+   "end": 18.8,
+   "move": "in"
+  }
+ ]
+}

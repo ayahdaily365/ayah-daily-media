@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/006045.mp3",
+ "out": "/tmp/w/out/ayah-daily_6-45_al-anam_jibreel.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:45",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "Every oppressor's story ends the same way.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.3,
+   "ar": "فَقُطِعَ دَابِرُ ٱلْقَوْمِ ٱلَّذِينَ ظَلَمُوا۟",
+   "en": "So the people that committed wrong were eliminated."
+  },
+  {
+   "start": 6.3,
+   "end": 11.9,
+   "ar": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+   "en": "And praise to Allah, Lord of the worlds."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c3.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/i10.jpg",
+   "start": 7.9,
+   "end": 11.9,
+   "move": "in"
+  }
+ ]
+}

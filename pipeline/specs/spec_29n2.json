@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/012087.mp3",
+ "out": "/tmp/w/out/ayah-daily_12-87_yusuf_rifai.mp4",
+ "surah_en": "Yusuf",
+ "surah_ar": "يوسف",
+ "ref": "12:87",
+ "reciter_en": "Hani Ar-Rifai",
+ "hook": "Never give up on Allah's relief.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.9,
+   "ar": "يَـٰبَنِىَّ ٱذْهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ",
+   "en": "O my sons, go and find out about Joseph and his brother"
+  },
+  {
+   "start": 6.9,
+   "end": 11.5,
+   "ar": "وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ",
+   "en": "and despair not of relief from Allah."
+  },
+  {
+   "start": 11.5,
+   "end": 21.0,
+   "ar": "إِنَّهُۥ لَا يَا۟يْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَـٰفِرُونَ",
+   "en": "Indeed, no one despairs of relief from Allah except the disbelieving people."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/i4.jpg",
+   "start": 7.9,
+   "end": 21.0,
+   "move": "in"
+  }
+ ]
+}

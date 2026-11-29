@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/065003.mp3",
+ "out": "/tmp/w/out/ayah-daily_65-3_at-talaq_muaiqly.mp4",
+ "surah_en": "At-Talaq",
+ "surah_ar": "الطلاق",
+ "ref": "65:3",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "He provides from where you never expected.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "ar": "وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+   "en": "And will provide for him from where he does not expect."
+  },
+  {
+   "start": 2.8,
+   "end": 6.3,
+   "ar": "وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ",
+   "en": "And whoever relies upon Allah - then He is sufficient for him."
+  },
+  {
+   "start": 6.3,
+   "end": 13.3,
+   "ar": "إِنَّ ٱللَّهَ بَـٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا",
+   "en": "Indeed, Allah will accomplish His purpose. Allah has already set for everything a decreed extent."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/i2.jpg",
+   "start": 7.9,
+   "end": 13.3,
+   "move": "in"
+  }
+ ]
+}

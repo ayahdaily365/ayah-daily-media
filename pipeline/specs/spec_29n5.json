@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/040052.mp3",
+ "out": "/tmp/w/out/ayah-daily_40-52_ghafir_ajamy.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:52",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "On that Day, no excuse will save them.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.4,
+   "ar": "يَوْمَ لَا يَنفَعُ ٱلظَّـٰلِمِينَ مَعْذِرَتُهُمْ",
+   "en": "The Day their excuse will not benefit the wrongdoers,"
+  },
+  {
+   "start": 5.4,
+   "end": 9.85,
+   "ar": "وَلَهُمُ ٱللَّعْنَةُ",
+   "en": "and they will have the curse,"
+  },
+  {
+   "start": 9.85,
+   "end": 12.9,
+   "ar": "وَلَهُمْ سُوٓءُ ٱلدَّارِ",
+   "en": "and they will have the worst home."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/i11.jpg",
+   "start": 7.9,
+   "end": 12.9,
+   "move": "in"
+  }
+ ]
+}
