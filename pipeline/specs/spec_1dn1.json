@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/029069.mp3",
+ "out": "/tmp/w/out/al-ankabut_29-69.mp4",
+ "surah_en": "Al-'Ankabut",
+ "surah_ar": "العنكبوت",
+ "ref": "29:69",
+ "reciter_en": "Hani Ar-Rifai",
+ "hook": "Keep going. He will guide you.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.2,
+   "ar": "وَٱلَّذِينَ جَـٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+   "en": "And those who strive for Us - We will surely guide them to Our ways."
+  },
+  {
+   "start": 7.2,
+   "end": 13.51,
+   "ar": "وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+   "en": "And indeed, Allah is with the doers of good."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s7.jpg",
+   "start": 7.9,
+   "end": 13.51,
+   "move": "in"
+  }
+ ]
+}

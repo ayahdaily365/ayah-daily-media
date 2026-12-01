@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/003200.mp3",
+ "out": "/tmp/w/out/al-imran_3-200.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:200",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "Tired of being patient?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.0,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱصْبِرُوا۟ وَصَابِرُوا۟ وَرَابِطُوا۟",
+   "en": "O you who have believed, persevere and endure and remain stationed"
+  },
+  {
+   "start": 7.0,
+   "end": 11.74,
+   "ar": "وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+   "en": "and fear Allah that you may be successful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c3.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s3.jpg",
+   "start": 7.9,
+   "end": 11.74,
+   "move": "in"
+  }
+ ]
+}

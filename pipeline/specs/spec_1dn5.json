@@ -1,0 +1,48 @@
+{
+ "audio": "/tmp/w/a2.mp3",
+ "out": "/tmp/w/out/al-baqarah_2-156.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:156-157",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "When you lose someone you love...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 9.55,
+   "ar": "ٱلَّذِينَ إِذَآ أَصَـٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟",
+   "en": "Who, when disaster strikes them, say,"
+  },
+  {
+   "start": 9.55,
+   "end": 16.14,
+   "ar": "إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+   "en": "\"Indeed we belong to Allah, and indeed to Him we will return.\""
+  },
+  {
+   "start": 16.14,
+   "end": 21.7,
+   "ar": "أُو۟لَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ",
+   "en": "Those are the ones upon whom are blessings from their Lord and mercy."
+  },
+  {
+   "start": 21.7,
+   "end": 27.3,
+   "ar": "وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
+   "en": "And it is those who are the rightly guided."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s9.jpg",
+   "start": 7.9,
+   "end": 27.3,
+   "move": "in"
+  }
+ ]
+}

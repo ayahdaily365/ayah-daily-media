@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/a70.mp3",
+ "out": "/tmp/w/out/al-maarij_70-5.mp4",
+ "surah_en": "Al-Ma'arij",
+ "surah_ar": "المعارج",
+ "ref": "70:5-7",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "They think it is far...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.16,
+   "ar": "فَٱصْبِرْ صَبْرًا جَمِيلًا",
+   "en": "So be patient with gracious patience."
+  },
+  {
+   "start": 4.16,
+   "end": 8.56,
+   "ar": "إِنَّهُمْ يَرَوْنَهُۥ بَعِيدًا",
+   "en": "Indeed, they see it as distant,"
+  },
+  {
+   "start": 8.56,
+   "end": 11.23,
+   "ar": "وَنَرَىٰهُ قَرِيبًا",
+   "en": "but We see it as near."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s2.jpg",
+   "start": 7.9,
+   "end": 11.23,
+   "move": "in"
+  }
+ ]
+}

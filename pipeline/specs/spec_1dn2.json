@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/018059.mp3",
+ "out": "/tmp/w/out/al-kahf_18-59.mp4",
+ "surah_en": "Al-Kahf",
+ "surah_ar": "الكهف",
+ "ref": "18:59",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Every oppressor has an appointed time...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.75,
+   "ar": "وَتِلْكَ ٱلْقُرَىٰٓ أَهْلَكْنَـٰهُمْ لَمَّا ظَلَمُوا۟",
+   "en": "And those cities - We destroyed them when they wronged,"
+  },
+  {
+   "start": 6.75,
+   "end": 11.35,
+   "ar": "وَجَعَلْنَا لِمَهْلِكِهِم مَّوْعِدًا",
+   "en": "and We made for their destruction an appointed time."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s5.jpg",
+   "start": 7.9,
+   "end": 11.35,
+   "move": "in"
+  }
+ ]
+}
