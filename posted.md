@@ -39,9 +39,9 @@
 
 
 | 2:155 Al-Baqarah | Yasser Al-Dosari | tests/patience | 2026-12-01 | 2026-12-05 07:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/geWu3SVDO3U | Claimed content found at upload (Yasser Al-Dosari) |
-| 14:47 Ibrahim | Nasser Al-Qatami | oppressed/promise | 2026-12-01 | NOT YET SCHEDULED (intended 2026-12-05 13:30) | pending | - |
-| 2:186 Al-Baqarah | Saad Al-Ghamdi | du'a/nearness | 2026-12-01 | NOT YET SCHEDULED (intended 2026-12-05 20:30) | pending | - |
-| 29:2 Al-'Ankabut | Minshawi (Murattal) | tests | 2026-12-01 | NOT YET SCHEDULED (intended 2026-12-06 07:30) | pending | - |
-| 21:47 Al-Anbiya | Fares Abbad | Judgement/justice | 2026-12-01 | NOT YET SCHEDULED (intended 2026-12-06 13:30) | pending | - |
+| 14:47 Ibrahim | Nasser Al-Qatami | oppressed/promise | 2026-12-01 | 2026-12-05 13:30 (YT, uploaded 1 Dec night; Buffer pending: queue/buffer/) | https://youtube.com/shorts/A3HX6ilkoEM | Claimed content found at upload (Qatami) |
+| 2:186 Al-Baqarah | Saad Al-Ghamdi | du'a/nearness | 2026-12-01 | 2026-12-05 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/gTh6IFMOxP8 | Claimed content found at upload (Saad Al-Ghamdi) |
+| 29:2 Al-'Ankabut | Minshawi (Murattal) | tests | 2026-12-01 | 2026-12-06 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/8I3Mruz2U9M | Claimed content found at upload (Minshawi) |
+| 21:47 Al-Anbiya | Fares Abbad | Judgement/justice | 2026-12-01 | 2026-12-06 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/re74aAstRaU | Claimed content found at upload (Fares Abbad) |
 
-Next free slot: **2026-12-05 13:30**. 1 Dec run: Buffer got the 4 pending posts (At-Talaq Dec 3 13:30, Yusuf Dec 3 20:30, Al-Hijr Dec 4 07:30, Al-An'am Dec 4 13:30); Buffer is full again (10/channel, last Buffer post Dec 4 13:30). The device bridge dropped during YouTube upload #2, so FIRST next run: (1) in YouTube Studio delete any untitled draft named "2 afternoon ibrahim 14 47" if one exists, (2) upload + schedule on YouTube the 4 unscheduled videos already rendered in queue/2026-12-05/ (2-afternoon, 3-evening) and queue/2026-12-06/ (1-morning, 2-afternoon) at Dec 5 13:30, Dec 5 20:30, Dec 6 07:30, Dec 6 13:30 (titles/captions in queue/2026-12-05/captions_and_schedule.md), (3) Buffer pending in order as slots free: queue/buffer/2026-12-04_3-evening_ghafir_40-52.mp4 (Dec 4 20:30, caption in queue/2026-12-04/captions_and_schedule.md), then queue/buffer/2026-12-05_* and 2026-12-06_* (captions in queue/2026-12-05/captions_and_schedule.md). Flow credits for 1 Dec are spent (5 Veo clips used).
+Next free slot: **2026-12-06 20:30**. (1 Dec night run in progress: 4 backlog Shorts now on YouTube; Buffer pending.)
