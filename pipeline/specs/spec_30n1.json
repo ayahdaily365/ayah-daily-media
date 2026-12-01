@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/002155.mp3",
+ "out": "/tmp/w/out/al-baqarah_2-155.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:155",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Every test comes with good news.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 11.0,
+   "ar": "وَلَنَبْلُوَنَّكُم بِشَىْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ",
+   "en": "And We will surely test you with something of fear and hunger"
+  },
+  {
+   "start": 11.0,
+   "end": 18.3,
+   "ar": "وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ",
+   "en": "and a loss of wealth and lives and fruits,"
+  },
+  {
+   "start": 18.3,
+   "end": 24.46,
+   "ar": "وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+   "en": "but give good tidings to the patient."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/f6.jpg",
+   "start": 7.9,
+   "end": 24.46,
+   "move": "in"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/014047.mp3",
+ "out": "/tmp/w/out/ibrahim_14-47.mp4",
+ "surah_en": "Ibrahim",
+ "surah_ar": "إبراهيم",
+ "ref": "14:47",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "To everyone who was wronged...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 11.75,
+   "ar": "فَلَا تَحْسَبَنَّ ٱللَّهَ مُخْلِفَ وَعْدِهِۦ رُسُلَهُۥٓ",
+   "en": "So never think that Allah will fail in His promise to His messengers."
+  },
+  {
+   "start": 11.75,
+   "end": 20.07,
+   "ar": "إِنَّ ٱللَّهَ عَزِيزٌ ذُو ٱنتِقَامٍ",
+   "en": "Indeed, Allah is Exalted in Might and Owner of Retribution."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/f0.jpg",
+   "start": 7.9,
+   "end": 20.07,
+   "move": "in"
+  }
+ ]
+}

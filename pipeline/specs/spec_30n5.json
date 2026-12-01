@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/021047.mp3",
+ "out": "/tmp/w/out/al-anbiya_21-47.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:47",
+ "reciter_en": "Fares Abbad",
+ "hook": "Not even a mustard seed is forgotten.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.75,
+   "ar": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَـٰمَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْـًٔا",
+   "en": "And We place the scales of justice for the Day of Resurrection, so no soul will be treated unjustly at all."
+  },
+  {
+   "start": 10.75,
+   "end": 16.65,
+   "ar": "وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا",
+   "en": "And if there is even the weight of a mustard seed, We will bring it forth."
+  },
+  {
+   "start": 16.65,
+   "end": 20.81,
+   "ar": "وَكَفَىٰ بِنَا حَـٰسِبِينَ",
+   "en": "And sufficient are We as accountant."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/f9.jpg",
+   "start": 7.9,
+   "end": 20.81,
+   "move": "in"
+  }
+ ]
+}

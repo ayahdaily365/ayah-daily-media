@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/002186.mp3",
+ "out": "/tmp/w/out/al-baqarah_2-186.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:186",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "He is closer than you think.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.3,
+   "ar": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ",
+   "en": "And when My servants ask you concerning Me - indeed I am near."
+  },
+  {
+   "start": 8.3,
+   "end": 13.8,
+   "ar": "أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ",
+   "en": "I respond to the invocation of the supplicant when he calls upon Me."
+  },
+  {
+   "start": 13.8,
+   "end": 21.39,
+   "ar": "فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
+   "en": "So let them respond to Me and believe in Me that they may be guided."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/f4.jpg",
+   "start": 7.9,
+   "end": 21.39,
+   "move": "in"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/029002.mp3",
+ "out": "/tmp/w/out/al-ankabut_29-2.mp4",
+ "surah_en": "Al-'Ankabut",
+ "surah_ar": "العنكبوت",
+ "ref": "29:2",
+ "reciter_en": "Minshawi",
+ "hook": "Why is life testing you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 9.25,
+   "ar": "أَحَسِبَ ٱلنَّاسُ أَن يُتْرَكُوٓا۟ أَن يَقُولُوٓا۟ ءَامَنَّا",
+   "en": "Do the people think that they will be left to say, \"We believe\""
+  },
+  {
+   "start": 9.25,
+   "end": 14.11,
+   "ar": "وَهُمْ لَا يُفْتَنُونَ",
+   "en": "and they will not be tried?"
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c3.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/f2.jpg",
+   "start": 7.9,
+   "end": 14.11,
+   "move": "in"
+  }
+ ]
+}
