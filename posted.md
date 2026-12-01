@@ -35,10 +35,10 @@
 | 12:87 Yusuf | Hani Ar-Rifai | hope/relief | 2026-11-29 | 2026-12-03 20:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/iHqWe9R3L0I | check (checks running) |
 | 15:97-98 Al-Hijr | Abu Bakr Ash-Shaatree | hurt by words/comfort | 2026-11-29 | 2026-12-04 07:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/yiDOb-Mwkig | Other notices (check) |
 | 6:45 Al-An'am | Muhammad Jibreel | oppressors' end | 2026-11-29 | 2026-12-04 13:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/6BD9jynq2A0 | check (checks running) |
-| 40:52 Ghafir | Ahmed Al-Ajamy | Judgement/wrongdoers | 2026-11-29 | 2026-12-04 20:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/oEFfggotY4Q | check (checks running) |
+| 40:52 Ghafir | Ahmed Al-Ajamy | Judgement/wrongdoers | 2026-11-29 | 2026-12-04 20:30 (YT + Buffer IG/TT/FB, Buffer added 1 Dec night) | https://youtube.com/shorts/oEFfggotY4Q | check (checks running) |
 
 
-| 2:155 Al-Baqarah | Yasser Al-Dosari | tests/patience | 2026-12-01 | 2026-12-05 07:30 (YT only; Buffer pending: queue/buffer/) | https://youtube.com/shorts/geWu3SVDO3U | Claimed content found at upload (Yasser Al-Dosari) |
+| 2:155 Al-Baqarah | Yasser Al-Dosari | tests/patience | 2026-12-01 | 2026-12-05 07:30 (YT + Buffer IG/TT/FB, Buffer added 1 Dec night) | https://youtube.com/shorts/geWu3SVDO3U | Claimed content found at upload (Yasser Al-Dosari) |
 | 14:47 Ibrahim | Nasser Al-Qatami | oppressed/promise | 2026-12-01 | 2026-12-05 13:30 (YT, uploaded 1 Dec night; Buffer pending: queue/buffer/) | https://youtube.com/shorts/A3HX6ilkoEM | Claimed content found at upload (Qatami) |
 | 2:186 Al-Baqarah | Saad Al-Ghamdi | du'a/nearness | 2026-12-01 | 2026-12-05 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/gTh6IFMOxP8 | Claimed content found at upload (Saad Al-Ghamdi) |
 | 29:2 Al-'Ankabut | Minshawi (Murattal) | tests | 2026-12-01 | 2026-12-06 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/8I3Mruz2U9M | Claimed content found at upload (Minshawi) |
