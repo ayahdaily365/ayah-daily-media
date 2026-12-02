@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/a/5.mp3",
+ "out": "/tmp/w/out/al-isra_17-81.mp4",
+ "surah_en": "Al-Isra",
+ "surah_ar": "الإسراء",
+ "ref": "17:81",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Falsehood never lasts...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 2.9,
+   "ar": "وَقُلْ جَآءَ ٱلْحَقُّ",
+   "en": "And say, \"Truth has come,"
+  },
+  {
+   "start": 2.9,
+   "end": 5.55,
+   "ar": "وَزَهَقَ ٱلْبَـٰطِلُ",
+   "en": "and falsehood has departed."
+  },
+  {
+   "start": 5.55,
+   "end": 10.83,
+   "ar": "إِنَّ ٱلْبَـٰطِلَ كَانَ زَهُوقًا",
+   "en": "Indeed, falsehood is ever bound to depart.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s5.jpg",
+   "start": 7.9,
+   "end": 10.83,
+   "move": "in"
+  }
+ ]
+}

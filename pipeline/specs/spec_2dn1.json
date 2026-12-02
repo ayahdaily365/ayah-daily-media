@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/a/1.mp3",
+ "out": "/tmp/w/out/at-taghabun_64-11.mp4",
+ "surah_en": "At-Taghabun",
+ "surah_ar": "التغابن",
+ "ref": "64:11",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "Nothing hits you by accident...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.7,
+   "ar": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ",
+   "en": "No disaster strikes except by permission of Allah."
+  },
+  {
+   "start": 5.7,
+   "end": 9.2,
+   "ar": "وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ",
+   "en": "And whoever believes in Allah - He will guide his heart."
+  },
+  {
+   "start": 9.2,
+   "end": 12.28,
+   "ar": "وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ",
+   "en": "And Allah is Knowing of all things."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s1.jpg",
+   "start": 7.9,
+   "end": 12.28,
+   "move": "in"
+  }
+ ]
+}

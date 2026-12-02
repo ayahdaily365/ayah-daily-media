@@ -1,0 +1,36 @@
+{
+ "audio": "/tmp/w/a/2.mp3",
+ "out": "/tmp/w/out/al-anfal_8-30.mp4",
+ "surah_en": "Al-Anfal",
+ "surah_ar": "الأنفال",
+ "ref": "8:30",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "When they plot against you...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.25,
+   "ar": "وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ",
+   "en": "And when those who disbelieved plotted against you to restrain you or kill you or evict you."
+  },
+  {
+   "start": 8.25,
+   "end": 14.48,
+   "ar": "وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ",
+   "en": "But they plan, and Allah plans. And Allah is the best of planners."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s2.jpg",
+   "start": 7.9,
+   "end": 14.48,
+   "move": "in"
+  }
+ ]
+}

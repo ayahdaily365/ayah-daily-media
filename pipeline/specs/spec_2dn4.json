@@ -1,0 +1,42 @@
+{
+ "audio": "/tmp/w/a/4.mp3",
+ "out": "/tmp/w/out/ghafir_40-44.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:44",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "When you've done all you can...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.1,
+   "ar": "فَسَتَذْكُرُونَ مَآ أَقُولُ لَكُمْ",
+   "en": "And you will remember what I say to you,"
+  },
+  {
+   "start": 5.1,
+   "end": 10.45,
+   "ar": "وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ",
+   "en": "and I entrust my affair to Allah."
+  },
+  {
+   "start": 10.45,
+   "end": 16.82,
+   "ar": "إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ",
+   "en": "Indeed, Allah is Seeing of His servants."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/tmp/w/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/tmp/w/img/s4.jpg",
+   "start": 7.9,
+   "end": 16.82,
+   "move": "in"
+  }
+ ]
+}
