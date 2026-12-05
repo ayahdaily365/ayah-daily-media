@@ -1,0 +1,48 @@
+{
+ "audio": "/home/claude/work/a/1.mp3",
+ "out": "/home/claude/work/out/at-tur_52-47.mp4",
+ "surah_en": "At-Tur",
+ "surah_ar": "الطور",
+ "ref": "52:47-48",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "You are never out of His sight...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.15,
+   "ar": "وَإِنَّ لِلَّذِينَ ظَلَمُوا۟ عَذَابًا دُونَ ذَٰلِكَ",
+   "en": "And indeed, for those who have wronged is a punishment before that,"
+  },
+  {
+   "start": 6.15,
+   "end": 8.62,
+   "ar": "وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+   "en": "but most of them do not know."
+  },
+  {
+   "start": 8.62,
+   "end": 13.0,
+   "ar": "وَٱصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا",
+   "en": "And be patient for the decision of your Lord, for indeed, you are in Our eyes."
+  },
+  {
+   "start": 13.0,
+   "end": 16.75,
+   "ar": "وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ",
+   "en": "And exalt [Allah] with praise of your Lord when you arise."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/9.jpg",
+   "start": 7.9,
+   "end": 16.75,
+   "move": "in"
+  }
+ ]
+}

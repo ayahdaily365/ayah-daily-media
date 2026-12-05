@@ -1,0 +1,48 @@
+{
+ "audio": "/home/claude/work/a/2.mp3",
+ "out": "/home/claude/work/out/ta-ha_20-111.mp4",
+ "surah_en": "Ta-Ha",
+ "surah_ar": "طه",
+ "ref": "20:111-112",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Every injustice will be answered...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.55,
+   "ar": "وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ",
+   "en": "And [all] faces will be humbled before the Ever-Living, the Self-Sustaining."
+  },
+  {
+   "start": 6.55,
+   "end": 10.69,
+   "ar": "وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+   "en": "And he will have failed who carries injustice."
+  },
+  {
+   "start": 10.69,
+   "end": 20.35,
+   "ar": "وَمَن يَعْمَلْ مِنَ ٱلصَّـٰلِحَـٰتِ وَهُوَ مُؤْمِنٌ",
+   "en": "But he who does of righteous deeds while he is a believer -"
+  },
+  {
+   "start": 20.35,
+   "end": 24.8,
+   "ar": "فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا",
+   "en": "he will neither fear injustice nor deprivation."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/7.jpg",
+   "start": 7.9,
+   "end": 24.8,
+   "move": "in"
+  }
+ ]
+}

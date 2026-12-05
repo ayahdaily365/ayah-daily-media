@@ -1,0 +1,42 @@
+{
+ "audio": "/home/claude/work/a/5.mp3",
+ "out": "/home/claude/work/out/an-nisa_4-40.mp4",
+ "surah_en": "An-Nisa",
+ "surah_ar": "النساء",
+ "ref": "4:40",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "Not even an atom is forgotten...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.5,
+   "ar": "إِنَّ ٱللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ",
+   "en": "Indeed, Allah does not do injustice, [even] as much as an atom's weight;"
+  },
+  {
+   "start": 4.5,
+   "end": 11.2,
+   "ar": "وَإِن تَكُ حَسَنَةً يُضَـٰعِفْهَا",
+   "en": "while if there is a good deed, He multiplies it"
+  },
+  {
+   "start": 11.2,
+   "end": 17.1,
+   "ar": "وَيُؤْتِ مِن لَّدُنْهُ أَجْرًا عَظِيمًا",
+   "en": "and gives from Himself a great reward."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/10.jpg",
+   "start": 7.9,
+   "end": 17.1,
+   "move": "in"
+  }
+ ]
+}

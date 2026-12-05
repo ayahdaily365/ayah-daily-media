@@ -1,0 +1,48 @@
+{
+ "audio": "/home/claude/work/a/4.mp3",
+ "out": "/home/claude/work/out/hud_11-114.mp4",
+ "surah_en": "Hud",
+ "surah_ar": "هود",
+ "ref": "11:114-115",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Nothing you endure is wasted...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.9,
+   "ar": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًا مِّنَ ٱلَّيْلِ",
+   "en": "And establish prayer at the two ends of the day and at the approach of the night."
+  },
+  {
+   "start": 6.9,
+   "end": 12.4,
+   "ar": "إِنَّ ٱلْحَسَنَـٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ",
+   "en": "Indeed, good deeds do away with misdeeds."
+  },
+  {
+   "start": 12.4,
+   "end": 16.15,
+   "ar": "ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+   "en": "That is a reminder for those who remember."
+  },
+  {
+   "start": 16.15,
+   "end": 22.35,
+   "ar": "وَٱصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ",
+   "en": "And be patient, for indeed, Allah does not allow to be lost the reward of those who do good."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/3.jpg",
+   "start": 7.9,
+   "end": 22.35,
+   "move": "in"
+  }
+ ]
+}
