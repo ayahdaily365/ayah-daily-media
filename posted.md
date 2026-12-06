@@ -51,9 +51,9 @@
 | 3:200 Ali 'Imran | Muhammad Jibreel | patience | 2026-12-01 | 2026-12-08 07:30 (YT, uploaded 2 Dec; Buffer added 5 Dec) | https://youtube.com/shorts/pRHrYVbFoB0 | Claimed content found at upload (Jibreel) |
 
 | 40:44 Ghafir | Ahmed Al-Ajamy | tawakkul/oppressed | 2026-12-02 | 2026-12-08 13:30 (YT + Buffer IG/TT/FB, Buffer added 5 Dec) | https://youtube.com/shorts/HKKnBffta2I | None at upload |
-| 64:11 At-Taghabun | Maher Al-Muaiqly | comfort/qadr | 2026-12-02 | 2026-12-08 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/_plSF1_4x-8 | None at upload |
-| 93:6-8 Ad-Duha | Minshawi (Murattal) | comfort/orphan | 2026-12-02 | 2026-12-09 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/HglCj_0MxF4 | Claimed content found at upload (Minshawi) |
-| 8:30 Al-Anfal | Yasser Al-Dosari | oppressed/plots | 2026-12-02 | 2026-12-09 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/G2z1Rc5LDvE | Claimed content found at upload (Dosari) |
+| 64:11 At-Taghabun | Maher Al-Muaiqly | comfort/qadr | 2026-12-02 | 2026-12-08 20:30 (YT + Buffer IG/TT/FB, Buffer added 6 Dec) | https://youtube.com/shorts/_plSF1_4x-8 | None at upload |
+| 93:6-8 Ad-Duha | Minshawi (Murattal) | comfort/orphan | 2026-12-02 | 2026-12-09 07:30 (YT + Buffer IG/TT/FB, Buffer added 6 Dec) | https://youtube.com/shorts/HglCj_0MxF4 | Claimed content found at upload (Minshawi) |
+| 8:30 Al-Anfal | Yasser Al-Dosari | oppressed/plots | 2026-12-02 | 2026-12-09 13:30 (YT + Buffer IG/TT/FB, Buffer added 6 Dec) | https://youtube.com/shorts/G2z1Rc5LDvE | Claimed content found at upload (Dosari) |
 | 17:81 Al-Isra | Nasser Al-Qatami | oppressors' end | 2026-12-02 | 2026-12-09 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/GqYNGyIG-4Y | Claimed content found at upload (Qatami) |
 
 | 10:62-64 Yunus | Fares Abbad | comfort/no fear no grief | 2026-12-03 | 2026-12-10 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/nkvEFL2PS84 | Other notices (check) |
@@ -68,4 +68,11 @@
 | 11:114-115 Hud | Saad Al-Ghamdi | patience/prayer | 2026-12-05 | 2026-12-12 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/yCvZj-RU9d0 | Other notices (check) |
 | 4:40 An-Nisa | Minshawi (Murattal) | justice/atom's weight | 2026-12-05 | 2026-12-13 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/84dRlz01PN8 | Other notices (check) |
 
-Next free slot: **2026-12-13 13:30** (YouTube is filled through Dec 13 07:30). 5 Dec run: 5 YouTube uploads, Veo used (50 credits). Buffer got 18:59 (Dec 7 13:30), 70:5 (Dec 7 20:30), 3:200 (Dec 8 07:30), 40:44 (Dec 8 13:30) and is full again (30 queued = 10/channel, last Buffer post Dec 8 13:30). Buffer pending, add in this order as slots free: queue/buffer/2026-12-08_3-evening_at-taghabun_64-11 (captions in queue/2026-12-09/captions_and_schedule.md), 2026-12-09_1/2/3 (captions in queue/2026-12-09/captions_and_schedule.md), 2026-12-10_1/2/3 and 2026-12-11_1/2 (captions in queue/2026-12-11/captions_and_schedule.md), then 2026-12-11_3, 2026-12-12_1/2/3, 2026-12-13_1 (captions in queue/2026-12-12/captions_and_schedule.md). Hani Ar-Rifai's 29:69 is BLOCKED GLOBALLY on YouTube (claim): avoid Hani Ar-Rifai on YouTube.
+
+| 22:38 Al-Hajj | Yasser Al-Dosari | oppressed/Allah defends | 2026-12-06 | 2026-12-13 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/HpAAvt-lQOs | Other notices (check) |
+| 40:45-46 Ghafir | Fares Abbad | oppressors' end/Pharaoh | 2026-12-06 | 2026-12-13 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/d40n8Q-0D0E | Other notices (check) |
+| 3:160 Ali 'Imran | Muhammad Jibreel | Allah's help/tawakkul | 2026-12-06 | 2026-12-14 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/oXjjQWL5x_A | Other notices (check) |
+| 25:27 Al-Furqan | Abu Bakr Ash-Shaatree | Judgement/wrongdoer's regret | 2026-12-06 | 2026-12-14 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/7ObHcS_X7oE | Other notices (check) |
+| 30:60 Ar-Rum | Ahmed Al-Ajamy | patience/promise | 2026-12-06 | 2026-12-14 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/VQ0gDY4j8kI | checks running at schedule |
+
+Next free slot: **2026-12-15 07:30** (YouTube is filled through Dec 14 20:30). 6 Dec run: 5 YouTube uploads, Veo used (50 credits). Buffer got 64:11 (Dec 8 20:30), 93:6-8 (Dec 9 07:30), 8:30 (Dec 9 13:30) and is full again (30 queued = 10/channel, last Buffer post Dec 9 13:30). Buffer pending, add in this order as slots free: queue/buffer/2026-12-09_3-evening_al-isra_17-81 (captions in queue/2026-12-09/captions_and_schedule.md), 2026-12-10_1/2/3 and 2026-12-11_1/2 (captions in queue/2026-12-11/captions_and_schedule.md), 2026-12-11_3, 2026-12-12_1/2/3, 2026-12-13_1 (captions in queue/2026-12-12/captions_and_schedule.md), then 2026-12-13_2/3, 2026-12-14_1/2/3 (captions in queue/2026-12-14/captions_and_schedule.md). Hani Ar-Rifai's 29:69 is BLOCKED GLOBALLY on YouTube (claim): avoid Hani Ar-Rifai on YouTube.
