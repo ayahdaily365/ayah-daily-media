@@ -20,7 +20,7 @@ No tear of the oppressed is forgotten.
 
 ## queue/2026-12-15/3-evening_ghafir_40-55.mp4
 **When:** Dec 15, 2026 8:30 PM
-**Title:** Be Patient, His Promise Is True 🤲 Surah Ghafir (40:55) | Saad Al-Ghamdi #shorts
+**Title:** Hold On, Allah's Promise Never Fails 🤲 Surah Ghafir (40:55) | Saad Al-Ghamdi #shorts
 **Caption:**
 So be patient. Indeed, the promise of Allah is truth. And glorify your Lord evening and morning. 🤲
 Surah Ghafir 40:55 · Recitation: Saad Al-Ghamdi
