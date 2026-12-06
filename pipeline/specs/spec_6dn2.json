@@ -1,0 +1,36 @@
+{
+ "audio": "assets/p/085010.mp3",
+ "out": "out/ayah-daily_al-buruj_85-10.mp4",
+ "surah_en": "Al-Buruj",
+ "surah_ar": "البروج",
+ "ref": "85:10",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "To those who hurt the believers...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.45,
+   "ar": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ ثُمَّ لَمْ يَتُوبُوا۟",
+   "en": "Indeed, those who have tortured the believing men and believing women and then have not repented"
+  },
+  {
+   "start": 10.45,
+   "end": 18.6,
+   "ar": "فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ",
+   "en": "will have the punishment of Hell, and they will have the punishment of the Burning Fire."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/p/h2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/p/i2b.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

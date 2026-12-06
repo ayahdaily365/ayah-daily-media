@@ -1,0 +1,42 @@
+{
+ "audio": "assets/p/039036.mp3",
+ "out": "out/ayah-daily_az-zumar_39-36.mp4",
+ "surah_en": "Az-Zumar",
+ "surah_ar": "الزمر",
+ "ref": "39:36",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "They threaten you? Read this.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.7,
+   "ar": "أَلَيْسَ ٱللَّهُ بِكَافٍ عَبْدَهُۥ",
+   "en": "Is not Allah sufficient for His Servant?"
+  },
+  {
+   "start": 3.7,
+   "end": 8.8,
+   "ar": "وَيُخَوِّفُونَكَ بِٱلَّذِينَ مِن دُونِهِۦ",
+   "en": "And yet, they threaten you with those other than Him."
+  },
+  {
+   "start": 8.8,
+   "end": 16.5,
+   "ar": "وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+   "en": "And whoever Allah leaves astray - for him there is no guide."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/p/h4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/p/i4b.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

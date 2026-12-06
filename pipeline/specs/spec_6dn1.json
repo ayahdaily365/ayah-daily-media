@@ -1,0 +1,36 @@
+{
+ "audio": "assets/p/006017.mp3",
+ "out": "out/ayah-daily_al-anam_6-17.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:17",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "Only He can remove this pain.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.1,
+   "ar": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ",
+   "en": "And if Allah should touch you with adversity, there is no remover of it except Him."
+  },
+  {
+   "start": 6.1,
+   "end": 12.5,
+   "ar": "وَإِن يَمْسَسْكَ بِخَيْرٍ فَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+   "en": "And if He touches you with good - then He is over all things competent."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/p/h1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/p/i1b.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

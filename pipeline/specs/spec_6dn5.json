@@ -1,0 +1,42 @@
+{
+ "audio": "assets/p/003178.mp3",
+ "out": "out/ayah-daily_al-imran_3-178.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:178",
+ "reciter_en": "Muhammad Siddiq Al-Minshawi",
+ "hook": "Why do oppressors seem to win?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 14.2,
+   "ar": "وَلَا يَحْسَبَنَّ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّمَا نُمْلِى لَهُمْ خَيْرٌ لِّأَنفُسِهِمْ",
+   "en": "And let not those who disbelieve ever think that [because] We extend their time it is better for them."
+  },
+  {
+   "start": 14.2,
+   "end": 22.3,
+   "ar": "إِنَّمَا نُمْلِى لَهُمْ لِيَزْدَادُوٓا۟ إِثْمًا",
+   "en": "We only extend it for them so that they may increase in sin,"
+  },
+  {
+   "start": 22.3,
+   "end": 27.5,
+   "ar": "وَلَهُمْ عَذَابٌ مُّهِينٌ",
+   "en": "and for them is a humiliating punishment."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/p/h5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/p/i5b.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "audio": "assets/p/040055.mp3",
+ "out": "out/ayah-daily_ghafir_40-55.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:55",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "His promise is true. Hold on.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.1,
+   "ar": "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ",
+   "en": "So be patient. Indeed, the promise of Allah is truth."
+  },
+  {
+   "start": 4.1,
+   "end": 7.6,
+   "ar": "وَٱسْتَغْفِرْ لِذَنۢبِكَ",
+   "en": "And ask forgiveness for your sin"
+  },
+  {
+   "start": 7.6,
+   "end": 12.8,
+   "ar": "وَسَبِّحْ بِحَمْدِ رَبِّكَ بِٱلْعَشِىِّ وَٱلْإِبْكَـٰرِ",
+   "en": "and exalt [Allah] with praise of your Lord in the evening and the morning."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/p/h3.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/p/i3b.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}
