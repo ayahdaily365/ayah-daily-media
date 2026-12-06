@@ -1,0 +1,48 @@
+{
+ "audio": "/home/claude/work/a/2.mp3",
+ "out": "/home/claude/work/out/ghafir_40-45.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:45-46",
+ "reciter_en": "Fares Abbad",
+ "hook": "Their plots can't touch you...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.05,
+   "ar": "فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُوا۟",
+   "en": "So Allah protected him from the evils they plotted,"
+  },
+  {
+   "start": 4.05,
+   "end": 9.6,
+   "ar": "وَحَاقَ بِـَٔالِ فِرْعَوْنَ سُوٓءُ ٱلْعَذَابِ",
+   "en": "and the people of Pharaoh were enveloped by the worst of punishment -"
+  },
+  {
+   "start": 9.6,
+   "end": 14.45,
+   "ar": "ٱلنَّارُ يُعْرَضُونَ عَلَيْهَا غُدُوًّا وَعَشِيًّا",
+   "en": "The Fire; they are exposed to it morning and evening."
+  },
+  {
+   "start": 14.45,
+   "end": 23.4,
+   "ar": "وَيَوْمَ تَقُومُ ٱلسَّاعَةُ أَدْخِلُوٓا۟ ءَالَ فِرْعَوْنَ أَشَدَّ ٱلْعَذَابِ",
+   "en": "And the Day the Hour appears [it will be said], \"Make the people of Pharaoh enter the severest punishment.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/n6.jpg",
+   "start": 7.9,
+   "end": 23.4,
+   "move": "in"
+  }
+ ]
+}

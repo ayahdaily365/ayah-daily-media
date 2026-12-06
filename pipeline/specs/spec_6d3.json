@@ -1,0 +1,42 @@
+{
+ "audio": "/home/claude/work/a/3.mp3",
+ "out": "/home/claude/work/out/al-imran_3-160.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:160",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "If Allah is with you...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.4,
+   "ar": "إِن يَنصُرْكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمْ",
+   "en": "If Allah should aid you, no one can overcome you;"
+  },
+  {
+   "start": 6.4,
+   "end": 14.5,
+   "ar": "وَإِن يَخْذُلْكُمْ فَمَن ذَا ٱلَّذِى يَنصُرُكُم مِّنۢ بَعْدِهِۦ",
+   "en": "but if He should forsake you, who is there that can aid you after Him?"
+  },
+  {
+   "start": 14.5,
+   "end": 19.27,
+   "ar": "وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+   "en": "And upon Allah let the believers rely."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c3.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/n5.jpg",
+   "start": 7.9,
+   "end": 19.27,
+   "move": "in"
+  }
+ ]
+}

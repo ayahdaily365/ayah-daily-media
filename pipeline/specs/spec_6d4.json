@@ -1,0 +1,36 @@
+{
+ "audio": "/home/claude/work/a/4.mp3",
+ "out": "/home/claude/work/out/al-furqan_25-27.mp4",
+ "surah_en": "Al-Furqan",
+ "surah_ar": "الفرقان",
+ "ref": "25:27",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "The day the oppressor will regret...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.6,
+   "ar": "وَيَوْمَ يَعَضُّ ٱلظَّالِمُ عَلَىٰ يَدَيْهِ",
+   "en": "And the Day the wrongdoer will bite on his hands [in regret]"
+  },
+  {
+   "start": 7.6,
+   "end": 15.9,
+   "ar": "يَقُولُ يَـٰلَيْتَنِى ٱتَّخَذْتُ مَعَ ٱلرَّسُولِ سَبِيلًا",
+   "en": "he will say, \"Oh, I wish I had taken with the Messenger a way.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/n2.jpg",
+   "start": 7.9,
+   "end": 15.9,
+   "move": "in"
+  }
+ ]
+}

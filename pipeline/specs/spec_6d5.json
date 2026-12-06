@@ -1,0 +1,36 @@
+{
+ "audio": "/home/claude/work/a/5.mp3",
+ "out": "/home/claude/work/out/ar-rum_30-60.mp4",
+ "surah_en": "Ar-Rum",
+ "surah_ar": "الروم",
+ "ref": "30:60",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Just hold on a little longer...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.35,
+   "ar": "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ",
+   "en": "So be patient. Indeed, the promise of Allah is truth."
+  },
+  {
+   "start": 4.35,
+   "end": 12.05,
+   "ar": "وَلَا يَسْتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ",
+   "en": "And let them not disquiet you who are not certain [in faith]."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/n10.jpg",
+   "start": 7.9,
+   "end": 12.05,
+   "move": "in"
+  }
+ ]
+}

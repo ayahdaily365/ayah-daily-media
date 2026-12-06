@@ -1,0 +1,36 @@
+{
+ "audio": "/home/claude/work/a/1.mp3",
+ "out": "/home/claude/work/out/al-hajj_22-38.mp4",
+ "surah_en": "Al-Hajj",
+ "surah_ar": "الحج",
+ "ref": "22:38",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "When no one stands up for you...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.4,
+   "ar": "إِنَّ ٱللَّهَ يُدَٰفِعُ عَنِ ٱلَّذِينَ ءَامَنُوٓا۟",
+   "en": "Indeed, Allah defends those who have believed."
+  },
+  {
+   "start": 5.4,
+   "end": 13.1,
+   "ar": "إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ خَوَّانٍ كَفُورٍ",
+   "en": "Indeed, Allah does not like everyone treacherous and ungrateful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "/home/claude/work/img/n8.jpg",
+   "start": 7.9,
+   "end": 13.1,
+   "move": "in"
+  }
+ ]
+}
