@@ -1,0 +1,49 @@
+{
+ "audio": "assets/v4.mp3",
+ "out": "out/zumar_39-10_fares.mp4",
+ "surah_en": "Az-Zumar",
+ "surah_ar": "الزمر",
+ "ref": "39:10",
+ "reciter_en": "Fares Abbad",
+ "hook": "Your patience is not wasted.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.55,
+   "ar": "قُلْ يَـٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ",
+   "en": "Say, \"O My servants who have believed, fear your Lord."
+  },
+  {
+   "start": 4.55,
+   "end": 9.5,
+   "ar": "لِلَّذِينَ أَحْسَنُوا۟ فِى هَـٰذِهِ ٱلدُّنْيَا حَسَنَةٌ",
+   "en": "For those who do good in this world is good,"
+  },
+  {
+   "start": 9.5,
+   "end": 12.3,
+   "ar": "وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ",
+   "en": "and the earth of Allah is spacious."
+  },
+  {
+   "start": 12.3,
+   "end": 19.5,
+   "ar": "إِنَّمَا يُوَفَّى ٱلصَّـٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ",
+   "en": "Indeed, the patient will be given their reward without account.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/hk4.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "assets/n/i4.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

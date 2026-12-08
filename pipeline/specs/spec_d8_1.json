@@ -1,0 +1,37 @@
+{
+ "audio": "assets/v1.mp3",
+ "out": "out/anbiya_21-83_shaatree.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:83",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "When the pain is too much…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.9,
+   "ar": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ",
+   "en": "And [mention] Job, when he called to his Lord,"
+  },
+  {
+   "start": 5.9,
+   "end": 11.5,
+   "ar": "أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "en": "\"Indeed, adversity has touched me, and You are the most merciful of the merciful.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/hk1.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "assets/n/i1.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

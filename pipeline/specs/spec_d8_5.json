@@ -1,0 +1,43 @@
+{
+ "audio": "assets/v5.mp3",
+ "out": "out/anbiya_21-11_muaiqly.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:11-12",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "What happened to unjust cities?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.65,
+   "ar": "وَكَمْ قَصَمْنَا مِن قَرْيَةٍ كَانَتْ ظَالِمَةً",
+   "en": "And how many a city which was unjust have We shattered"
+  },
+  {
+   "start": 4.65,
+   "end": 9.0,
+   "ar": "وَأَنشَأْنَا بَعْدَهَا قَوْمًا ءَاخَرِينَ",
+   "en": "and produced after it another people."
+  },
+  {
+   "start": 9.0,
+   "end": 16.0,
+   "ar": "فَلَمَّآ أَحَسُّوا۟ بَأْسَنَآ إِذَا هُم مِّنْهَا يَرْكُضُونَ",
+   "en": "And when they perceived Our punishment, at once they fled from it."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/hk5.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "assets/n/i5.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

@@ -44,3 +44,12 @@ Let not the disbelievers think that the time We give them is good for them. We o
 Surah Ali 'Imran 3:178 · Recitation: Muhammad Siddiq Al-Minshawi
 Delay is not escape.
 #Quran #QuranRecitation #DailyAyah #Justice #IslamicReminder
+
+## queue/2026-12-16/3-evening_az-zumar_39-10.mp4  (made 2026-12-08)
+**When:** Dec 16, 2026 8:30 PM
+**Title:** Your Patience Is Not Wasted 🤲 Surah Az-Zumar (39:10) | Fares Abbad #shorts
+**Caption:**
+Indeed, the patient will be given their reward without account. 🤲
+Surah Az-Zumar 39:10 · Recitation: Fares Abbad
+Every quiet tear you held back is written.
+#Quran #QuranRecitation #DailyAyah #Sabr #IslamicReminder

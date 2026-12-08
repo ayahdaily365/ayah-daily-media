@@ -1,0 +1,43 @@
+{
+ "audio": "assets/v3.mp3",
+ "out": "out/shuara_26-87_jibreel.mp4",
+ "surah_en": "Ash-Shu'ara",
+ "surah_ar": "الشعراء",
+ "ref": "26:87-89",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "The only thing that will matter…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.83,
+   "ar": "وَلَا تُخْزِنِى يَوْمَ يُبْعَثُونَ",
+   "en": "And do not disgrace me on the Day they are [all] resurrected -"
+  },
+  {
+   "start": 3.83,
+   "end": 8.72,
+   "ar": "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ",
+   "en": "The Day when there will not benefit [anyone] wealth or children"
+  },
+  {
+   "start": 8.72,
+   "end": 13.7,
+   "ar": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+   "en": "But only one who comes to Allah with a sound heart."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/hk3.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "assets/n/i3.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

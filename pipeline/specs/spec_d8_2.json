@@ -1,0 +1,43 @@
+{
+ "audio": "assets/v2.mp3",
+ "out": "out/araf_7-128_ajamy.mp4",
+ "surah_en": "Al-A'raf",
+ "surah_ar": "الأعراف",
+ "ref": "7:128",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "To everyone being oppressed…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.85,
+   "ar": "قَالَ مُوسَىٰ لِقَوْمِهِ ٱسْتَعِينُوا۟ بِٱللَّهِ وَٱصْبِرُوٓا۟",
+   "en": "Said Moses to his people, \"Seek help through Allah and be patient."
+  },
+  {
+   "start": 4.85,
+   "end": 12.35,
+   "ar": "إِنَّ ٱلْأَرْضَ لِلَّهِ يُورِثُهَا مَن يَشَآءُ مِنْ عِبَادِهِۦ",
+   "en": "Indeed, the earth belongs to Allah. He causes to inherit it whom He wills of His servants."
+  },
+  {
+   "start": 12.35,
+   "end": 16.0,
+   "ar": "وَٱلْعَـٰقِبَةُ لِلْمُتَّقِينَ",
+   "en": "And the [best] outcome is for the righteous.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/hk2.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "assets/n/i2.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
