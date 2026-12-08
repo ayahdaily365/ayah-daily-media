@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/a/57_23.mp3",
+ "out": "/home/claude/work/out/57_23.mp4",
+ "surah_en": "Al-Hadid",
+ "surah_ar": "الحديد",
+ "ref": "57:23",
+ "reciter_en": "Minshawi",
+ "hook": "For everything you lost...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.35,
+   "ar": "لِّكَيْلَا تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ",
+   "en": "In order that you not despair over what has eluded you"
+  },
+  {
+   "start": 6.35,
+   "end": 11.5,
+   "ar": "وَلَا تَفْرَحُوا۟ بِمَآ ءَاتَىٰكُمْ",
+   "en": "and not exult in pride over what He has given you."
+  },
+  {
+   "start": 11.5,
+   "end": 18.6,
+   "ar": "وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+   "en": "And Allah does not like everyone self-deluded and boastful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/h3.mp4",
+   "start": 0,
+   "end": 7.9,
+   "fallback": "/home/claude/work/img/i1.jpg"
+  },
+  {
+   "path": "/home/claude/work/img/i9.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

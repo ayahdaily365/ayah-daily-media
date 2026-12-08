@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/a/58_21.mp3",
+ "out": "/home/claude/work/out/58_21.mp4",
+ "surah_en": "Al-Mujadila",
+ "surah_ar": "المجادلة",
+ "ref": "58:21",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Who will win in the end?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.7,
+   "ar": "كَتَبَ ٱللَّهُ لَأَغْلِبَنَّ أَنَا۠ وَرُسُلِىٓ",
+   "en": "Allah has decreed, \"I will surely overcome, I and My messengers.\""
+  },
+  {
+   "start": 5.7,
+   "end": 10.9,
+   "ar": "إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌ",
+   "en": "Indeed, Allah is Powerful and Exalted in Might."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/h2.mp4",
+   "start": 0,
+   "end": 7.9,
+   "fallback": "/home/claude/work/img/i2.jpg"
+  },
+  {
+   "path": "/home/claude/work/img/i0.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

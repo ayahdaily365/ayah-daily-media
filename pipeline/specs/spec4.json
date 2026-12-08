@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/a/10_44.mp3",
+ "out": "/home/claude/work/out/10_44.mp4",
+ "surah_en": "Yunus",
+ "surah_ar": "يونس",
+ "ref": "10:44",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Allah never wrongs anyone.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.55,
+   "ar": "إِنَّ ٱللَّهَ لَا يَظْلِمُ ٱلنَّاسَ شَيْـًٔا",
+   "en": "Indeed, Allah does not wrong the people at all,"
+  },
+  {
+   "start": 5.55,
+   "end": 12.8,
+   "ar": "وَلَـٰكِنَّ ٱلنَّاسَ أَنفُسَهُمْ يَظْلِمُونَ",
+   "en": "but it is the people who are wronging themselves."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/h4.mp4",
+   "start": 0,
+   "end": 7.9,
+   "fallback": "/home/claude/work/img/i7.jpg"
+  },
+  {
+   "path": "/home/claude/work/img/i6.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}
