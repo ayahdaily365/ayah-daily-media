@@ -1,0 +1,42 @@
+{
+ "audio": "assets/v103.mp3",
+ "out": "out/103-1.mp4",
+ "surah_en": "Al-'Asr",
+ "surah_ar": "العصر",
+ "ref": "103:1-3",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Who will make it through?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 1.4,
+   "ar": "وَٱلْعَصْرِ",
+   "en": "By time,"
+  },
+  {
+   "start": 1.4,
+   "end": 5.3,
+   "ar": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+   "en": "Indeed, mankind is in loss,"
+  },
+  {
+   "start": 5.3,
+   "end": 14.13,
+   "ar": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+   "en": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/c4.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/n/f9.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

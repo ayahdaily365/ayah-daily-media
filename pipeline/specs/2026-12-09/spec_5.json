@@ -1,0 +1,36 @@
+{
+ "audio": "assets/v3.mp3",
+ "out": "out/3-123.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:123",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Feeling weak and outnumbered?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.75,
+   "ar": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ",
+   "en": "And already had Allah given you victory at Badr while you were weak."
+  },
+  {
+   "start": 5.75,
+   "end": 11.02,
+   "ar": "فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ",
+   "en": "Then fear Allah; perhaps you will be grateful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/c5.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/n/f3.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "audio": "assets/v61.mp3",
+ "out": "out/61-8.mp4",
+ "surah_en": "As-Saff",
+ "surah_ar": "الصف",
+ "ref": "61:8",
+ "reciter_en": "Fares Abbad",
+ "hook": "They tried to silence the truth?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.4,
+   "ar": "يُرِيدُونَ لِيُطْفِـُٔوا۟ نُورَ ٱللَّهِ بِأَفْوَٰهِهِمْ",
+   "en": "They want to extinguish the light of Allah with their mouths,"
+  },
+  {
+   "start": 5.4,
+   "end": 11.56,
+   "ar": "وَٱللَّهُ مُتِمُّ نُورِهِۦ وَلَوْ كَرِهَ ٱلْكَـٰفِرُونَ",
+   "en": "but Allah will perfect His light, although the disbelievers dislike it."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/c2.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/n/f7.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}

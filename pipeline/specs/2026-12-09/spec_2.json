@@ -1,0 +1,42 @@
+{
+ "audio": "assets/v86.mp3",
+ "out": "out/86-15.mp4",
+ "surah_en": "At-Tariq",
+ "surah_ar": "الطارق",
+ "ref": "86:15-17",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Are they plotting against you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.4,
+   "ar": "إِنَّهُمْ يَكِيدُونَ كَيْدًا",
+   "en": "Indeed, they are planning a plan,"
+  },
+  {
+   "start": 3.4,
+   "end": 5.6,
+   "ar": "وَأَكِيدُ كَيْدًا",
+   "en": "But I am planning a plan."
+  },
+  {
+   "start": 5.6,
+   "end": 11.31,
+   "ar": "فَمَهِّلِ ٱلْكَـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا",
+   "en": "So allow time for the disbelievers. Leave them awhile."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "assets/n/c1.mp4",
+   "start": 0,
+   "end": 7.9
+  },
+  {
+   "path": "assets/n/f5.jpg",
+   "start": 7.9,
+   "end": 30,
+   "move": "in"
+  }
+ ]
+}
