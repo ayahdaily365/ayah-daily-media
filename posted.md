@@ -64,9 +64,9 @@
 
 | 52:47-48 At-Tur | Maher Al-Muaiqly | comfort/oppressors | 2026-12-05 | 2026-12-11 20:30 (YT + Buffer IG/TT/FB, Buffer added 8 Dec night) | https://youtube.com/shorts/kk1ObDK7C1I | Other notices (check) |
 | 20:111-112 Ta-Ha | Nasser Al-Qatami | injustice/Judgement | 2026-12-05 | 2026-12-12 07:30 (YT + Buffer IG/TT/FB, Buffer added 8 Dec night) | https://youtube.com/shorts/agzjZZS-AvM | Other notices (check) |
-| 47:7 Muhammad | Ahmed Al-Ajamy | Allah's help/steadfast | 2026-12-05 | 2026-12-12 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/gtxIU9v8QSo | None at upload |
-| 11:114-115 Hud | Saad Al-Ghamdi | patience/prayer | 2026-12-05 | 2026-12-12 20:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/yCvZj-RU9d0 | Other notices (check) |
-| 4:40 An-Nisa | Minshawi (Murattal) | justice/atom's weight | 2026-12-05 | 2026-12-13 07:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/84dRlz01PN8 | Other notices (check) |
+| 47:7 Muhammad | Ahmed Al-Ajamy | Allah's help/steadfast | 2026-12-05 | 2026-12-12 13:30 (YT + Buffer IG/TT/FB, Buffer added 9 Dec night) | https://youtube.com/shorts/gtxIU9v8QSo | None at upload |
+| 11:114-115 Hud | Saad Al-Ghamdi | patience/prayer | 2026-12-05 | 2026-12-12 20:30 (YT + Buffer IG/TT/FB, Buffer added 9 Dec night) | https://youtube.com/shorts/yCvZj-RU9d0 | Other notices (check) |
+| 4:40 An-Nisa | Minshawi (Murattal) | justice/atom's weight | 2026-12-05 | 2026-12-13 07:30 (YT + Buffer IG/TT/FB, Buffer added 9 Dec night) | https://youtube.com/shorts/84dRlz01PN8 | Other notices (check) |
 
 
 | 22:38 Al-Hajj | Yasser Al-Dosari | oppressed/Allah defends | 2026-12-06 | 2026-12-13 13:30 (YT; Buffer pending: queue/buffer/) | https://youtube.com/shorts/HpAAvt-lQOs | Other notices (check) |
@@ -90,8 +90,14 @@
 
 | 10:65 Yunus | Yasser Al-Dosari | hurt by words/comfort | 2026-12-08 | 2026-12-18 13:30 (YT; Buffer pending: queue/2026-12-18/) | https://youtube.com/shorts/Ot7bzMzpkVw | Claimed content found at upload (Dosari) |
 | 58:21 Al-Mujadila | Nasser Al-Qatami | oppressed/victory | 2026-12-08 | 2026-12-18 20:30 (YT; Buffer pending: queue/2026-12-18/) | https://youtube.com/shorts/N_6x_Rc-zxo | checks running at schedule |
-| 57:23 Al-Hadid | Minshawi (Murattal) | loss/comfort | 2026-12-08 | NOT YET UPLOADED (YT daily limit): target 2026-12-19 07:30; file queue/2026-12-19/ | - | - |
-| 10:44 Yunus | Saad Al-Ghamdi | justice | 2026-12-08 | NOT YET UPLOADED (YT daily limit): target 2026-12-19 13:30; file queue/2026-12-19/ | - | - |
-| 69:18 Al-Haqqah | Minshawi (Mujawwad) | Judgement/nothing hidden | 2026-12-08 | NOT YET UPLOADED (YT daily limit): target 2026-12-19 20:30; file queue/2026-12-19/ | - | - |
+| 57:23 Al-Hadid | Minshawi (Murattal) | loss/comfort | 2026-12-08 | 2026-12-19 07:30 (YT, uploaded 9 Dec; Buffer pending: queue/2026-12-19/) | https://youtube.com/shorts/dbLhuBNByNw | check |
+| 10:44 Yunus | Saad Al-Ghamdi | justice | 2026-12-08 | 2026-12-19 13:30 (YT, uploaded 9 Dec; Buffer pending: queue/2026-12-19/) | https://youtube.com/shorts/EQ5k5KhlqAQ | Claimed content found at upload (Ghamdi) |
+| 69:18 Al-Haqqah | Minshawi (Mujawwad) | Judgement/nothing hidden | 2026-12-08 | 2026-12-19 20:30 (YT, uploaded 9 Dec; Buffer pending: queue/2026-12-19/) | https://youtube.com/shorts/PgPhj80PKJA | check |
 
-Next free slot: **YouTube 2026-12-19 07:30** (filled through Dec 18 20:30). 8 Dec night run (~22:15 Lagos): Buffer first: queue was 12 (Dec 9 x3 + Dec 10 07:30 already there, so 17:81 and 10:62-64 were in Buffer after all); added 6 backlog posts (Dec 10 13:30 through Dec 12 07:30) -> 30 = full. Flow: 10 images (Nano Banana 3) + 5 Veo 3.1 Lite clips (50 credits). YouTube: uploaded 10:65 + 58:21, then **"Daily upload limit reached"** (7 uploads at ~05:00 8 Dec + 2 now). **Next run, first upload the 3 rendered videos in queue/2026-12-19/ (captions in its captions_and_schedule.md) into Dec 19 07:30/13:30/20:30, then make new videos from Dec 20 07:30.** Buffer pending (add in date order as slots free, next Buffer slot Dec 12 13:30): queue/buffer/ files from 2026-12-12_2 onward, then queue/2026-12-18/2-*, 3-*, then queue/2026-12-19/*.
+| 23:62 Al-Mu'minun | Muhammad Jibreel | comfort/capacity | 2026-12-09 | 2026-12-20 07:30 (YT; Buffer pending: queue/2026-12-20/) | https://youtube.com/shorts/n5DLokDfsDI | Other notices (check) |
+| 86:15-17 At-Tariq | Yasser Al-Dosari | oppressed/their plots | 2026-12-09 | 2026-12-20 13:30 (YT; Buffer pending: queue/2026-12-20/) | https://youtube.com/shorts/yGD8XYDH3xY | Other notices (check) |
+| 61:8 As-Saff | Fares Abbad | oppressed/light not extinguished | 2026-12-09 | 2026-12-20 20:30 (YT; Buffer pending: queue/2026-12-20/) | https://youtube.com/shorts/2v6uaCu51yM | Other notices (check) |
+| 103:1-3 Al-'Asr | Abu Bakr Ash-Shaatree | patience/hard times | 2026-12-09 | 2026-12-21 07:30 (YT; Buffer pending: queue/2026-12-21/) | https://youtube.com/shorts/a4uqBIILWZo | check |
+| 3:123 Ali 'Imran | Ahmed Al-Ajamy | the weak given victory | 2026-12-09 | 2026-12-21 13:30 (YT; Buffer pending: queue/2026-12-21/) | https://youtube.com/shorts/ZMDDzmJGs3o | check |
+
+Next free slot: **YouTube 2026-12-21 20:30** (filled through Dec 21 13:30). **Buffer: full (30/30), filled through Dec 13 07:30; next Buffer slot Dec 13 13:30.** 9 Dec night run (~22:15-23:45 Lagos): YouTube uploaded 3 backlog (Dec 19) + 5 new (Dec 20-21); Buffer +3 backlog (Dec 12 13:30, Dec 12 20:30, Dec 13 07:30) -> 30. Flow: 10 images (Nano Banana 3) + 5 Veo 3.1 Lite clips (50 credits). Two junk draft uploads left in Studio (a 171-byte failed upload "al asr 103 1" = Processing abandoned, and an interrupted duplicate "Victory Came When They Were Weak" draft): user can delete them. Buffer pending (add in date order as slots free): queue/buffer/ files from 2026-12-13_2 onward, then queue/2026-12-18/2-*, 3-*, then queue/2026-12-19/*, queue/2026-12-20/*, queue/2026-12-21/* (captions in each folder's captions_and_schedule.md; Dec 19 captions are in queue/2026-12-19/).
