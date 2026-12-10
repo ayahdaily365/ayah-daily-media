@@ -1,0 +1,25 @@
+{
+ "n": 5,
+ "audio": "assets/v5.mp3",
+ "out": "out/ayah-daily_78-40_an-naba_dosari.mp4",
+ "surah_en": "An-Naba",
+ "surah_ar": "النبأ",
+ "ref": "78:40",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "He will wish he were dust.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 13.2,
+   "ar": "إِنَّآ أَنذَرْنَـٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ",
+   "en": "Indeed, We have warned you of an impending punishment on the Day when a man will observe what his hands have put forth"
+  },
+  {
+   "start": 13.2,
+   "end": 23.2,
+   "ar": "وَيَقُولُ ٱلْكَافِرُ يَـٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+   "en": "and the disbeliever will say, \"Oh, I wish that I were dust!\""
+  }
+ ],
+ "dur": 23.2
+}

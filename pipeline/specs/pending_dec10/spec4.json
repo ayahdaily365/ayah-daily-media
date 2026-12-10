@@ -1,0 +1,25 @@
+{
+ "n": 4,
+ "audio": "assets/v4.mp3",
+ "out": "out/ayah-daily_9-129_at-tawbah_ghamdi.mp4",
+ "surah_en": "At-Tawbah",
+ "surah_ar": "التوبة",
+ "ref": "9:129",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "When everyone turns away…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.1,
+   "ar": "فَإِن تَوَلَّوْا۟ فَقُلْ حَسْبِىَ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ",
+   "en": "But if they turn away, say, \"Sufficient for me is Allah; there is no deity except Him."
+  },
+  {
+   "start": 8.1,
+   "end": 15.4,
+   "ar": "عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+   "en": "On Him I have relied, and He is the Lord of the Great Throne.\""
+  }
+ ],
+ "dur": 15.4
+}
