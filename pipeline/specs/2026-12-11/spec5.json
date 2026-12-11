@@ -1,7 +1,7 @@
 {
  "n": 5,
- "audio": "assets/v5.mp3",
- "out": "out/ayah-daily_78-40_an-naba_dosari.mp4",
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/pending_dec10/v5.mp3",
+ "out": "/root/w/out/ayah-daily_78-40_an-naba_dosari.mp4",
  "surah_en": "An-Naba",
  "surah_ar": "النبأ",
  "ref": "78:40",
@@ -21,5 +21,18 @@
    "en": "and the disbeliever will say, \"Oh, I wish that I were dust!\""
   }
  ],
- "dur": 23.2
+ "dur": 23.2,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c5.mp4",
+   "start": 0,
+   "end": 8
+  },
+  {
+   "path": "/root/w/img/0.jpg",
+   "start": 8,
+   "end": 23.2,
+   "move": "in"
+  }
+ ]
 }

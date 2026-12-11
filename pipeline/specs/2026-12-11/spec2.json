@@ -1,7 +1,7 @@
 {
  "n": 2,
- "audio": "assets/v2.mp3",
- "out": "out/ayah-daily_37-171_as-saffat_qatami.mp4",
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/pending_dec10/v2.mp3",
+ "out": "/root/w/out/ayah-daily_37-171_as-saffat_qatami.mp4",
  "surah_en": "As-Saffat",
  "surah_ar": "الصافات",
  "ref": "37:171-173",
@@ -27,5 +27,18 @@
    "en": "And indeed, Our soldiers will be those who overcome."
   }
  ],
- "dur": 20.6
+ "dur": 20.6,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c2.mp4",
+   "start": 0,
+   "end": 8
+  },
+  {
+   "path": "/root/w/img/8.jpg",
+   "start": 8,
+   "end": 20.6,
+   "move": "in"
+  }
+ ]
 }

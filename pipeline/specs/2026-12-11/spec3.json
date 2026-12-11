@@ -1,7 +1,7 @@
 {
  "n": 3,
- "audio": "assets/v3.mp3",
- "out": "out/ayah-daily_41-30_fussilat_minshawi.mp4",
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/pending_dec10/v3.mp3",
+ "out": "/root/w/out/ayah-daily_41-30_fussilat_minshawi.mp4",
  "surah_en": "Fussilat",
  "surah_ar": "فصلت",
  "ref": "41:30",
@@ -21,5 +21,18 @@
    "en": "\"Do not fear and do not grieve but receive good tidings of Paradise, which you were promised.\""
   }
  ],
- "dur": 30.0
+ "dur": 30.0,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c3.mp4",
+   "start": 0,
+   "end": 8
+  },
+  {
+   "path": "/root/w/img/5.jpg",
+   "start": 8,
+   "end": 30.0,
+   "move": "in"
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "n": 1,
- "audio": "assets/v1.mp3",
- "out": "out/ayah-daily_73-9_al-muzzammil_muaiqly.mp4",
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/pending_dec10/v1.mp3",
+ "out": "/root/w/out/ayah-daily_73-9_al-muzzammil_muaiqly.mp4",
  "surah_en": "Al-Muzzammil",
  "surah_ar": "المزمل",
  "ref": "73:9-10",
@@ -21,5 +21,18 @@
    "en": "And be patient over what they say and avoid them with gracious avoidance."
   }
  ],
- "dur": 11.7
+ "dur": 11.7,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c1t.mp4",
+   "start": 0,
+   "end": 3.4
+  },
+  {
+   "path": "/root/w/img/1.jpg",
+   "start": 3.4,
+   "end": 11.7,
+   "move": "in"
+  }
+ ]
 }
