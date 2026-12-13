@@ -1,0 +1,38 @@
+{
+ "n": 4,
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/2026-12-13/040018_Fares_Abbad_64kbps.mp3",
+ "out": "/root/w/out/ayah-daily_40-18_ghafir_fares.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:18",
+ "reciter_en": "Fares Abbad",
+ "hook": "No friend. No intercessor.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.25,
+   "ar": "وَأَنذِرْهُمْ يَوْمَ ٱلْـَٔازِفَةِ إِذِ ٱلْقُلُوبُ لَدَى ٱلْحَنَاجِرِ كَـٰظِمِينَ",
+   "en": "And warn them of the Approaching Day, when hearts are at the throats, filled [with distress]."
+  },
+  {
+   "start": 8.25,
+   "end": 15.9,
+   "ar": "مَا لِلظَّـٰلِمِينَ مِنْ حَمِيمٍ وَلَا شَفِيعٍ يُطَاعُ",
+   "en": "For the wrongdoers there will be no devoted friend and no intercessor [who is] obeyed."
+  }
+ ],
+ "dur": 15.9,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c4.mp4",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "path": "/root/w/img/s4.jpg",
+   "start": 6,
+   "end": 15.9,
+   "move": "in"
+  }
+ ]
+}

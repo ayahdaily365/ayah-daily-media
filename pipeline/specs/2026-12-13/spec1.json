@@ -1,0 +1,44 @@
+{
+ "n": 1,
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/2026-12-13/002250_Muhammad_Jibreel_128kbps.mp3",
+ "out": "/root/w/out/ayah-daily_2-250_al-baqarah_jibreel.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:250",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "When the enemy looks too big…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 11.6,
+   "ar": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟",
+   "en": "And when they went forth to [face] Goliath and his soldiers, they said,"
+  },
+  {
+   "start": 11.6,
+   "end": 17.1,
+   "ar": "رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا",
+   "en": "\"Our Lord, pour upon us patience and plant firmly our feet"
+  },
+  {
+   "start": 17.1,
+   "end": 23.4,
+   "ar": "وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "en": "and give us victory over the disbelieving people.\""
+  }
+ ],
+ "dur": 23.4,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c1.mp4",
+   "start": 0,
+   "end": 8
+  },
+  {
+   "path": "/root/w/img/s1.jpg",
+   "start": 8,
+   "end": 23.4,
+   "move": "in"
+  }
+ ]
+}

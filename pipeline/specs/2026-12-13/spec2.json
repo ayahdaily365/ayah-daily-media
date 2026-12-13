@@ -1,0 +1,50 @@
+{
+ "n": 2,
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/2026-12-13/002216_Abu_Bakr_Ash-Shaatree_128kbps.mp3",
+ "out": "/root/w/out/ayah-daily_2-216_al-baqarah_shaatree.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:216",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "What if what you lost was protecting you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.6,
+   "ar": "كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ",
+   "en": "Battle has been enjoined upon you while it is hateful to you."
+  },
+  {
+   "start": 4.6,
+   "end": 11.5,
+   "ar": "وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًٔا وَهُوَ خَيْرٌ لَّكُمْ",
+   "en": "But perhaps you hate a thing and it is good for you;"
+  },
+  {
+   "start": 11.5,
+   "end": 17.95,
+   "ar": "وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًٔا وَهُوَ شَرٌّ لَّكُمْ",
+   "en": "and perhaps you love a thing and it is bad for you."
+  },
+  {
+   "start": 17.95,
+   "end": 23.4,
+   "ar": "وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ",
+   "en": "And Allah knows, while you know not."
+  }
+ ],
+ "dur": 23.4,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c2.mp4",
+   "start": 0,
+   "end": 7
+  },
+  {
+   "path": "/root/w/img/s2.jpg",
+   "start": 7,
+   "end": 23.4,
+   "move": "in"
+  }
+ ]
+}

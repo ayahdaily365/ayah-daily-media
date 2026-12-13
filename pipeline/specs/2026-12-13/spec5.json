@@ -1,0 +1,32 @@
+{
+ "n": 5,
+ "audio": "/home/claude/ayah-daily-media/pipeline/specs/2026-12-13/033003_Minshawy_Mujawwad_192kbps.mp3",
+ "out": "/root/w/out/ayah-daily_33-3_al-ahzab_minshawi.mp4",
+ "surah_en": "Al-Ahzab",
+ "surah_ar": "الأحزاب",
+ "ref": "33:3",
+ "reciter_en": "Al-Minshawi",
+ "hook": "Too tired to carry it alone?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 13.0,
+   "ar": "وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+   "en": "And rely upon Allah; and sufficient is Allah as Disposer of affairs."
+  }
+ ],
+ "dur": 13.0,
+ "scenes": [
+  {
+   "path": "/root/w/clips/c5.mp4",
+   "start": 0,
+   "end": 6
+  },
+  {
+   "path": "/root/w/img/s5.jpg",
+   "start": 6,
+   "end": 13.0,
+   "move": "in"
+  }
+ ]
+}
