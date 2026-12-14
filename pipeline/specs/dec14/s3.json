@@ -1,0 +1,49 @@
+{
+ "audio": "/home/claude/work/a/v3.mp3",
+ "out": "/home/claude/work/out/v3.mp4",
+ "surah_en": "Hud",
+ "surah_ar": "هود",
+ "ref": "11:113",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Never side with the oppressor",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.75,
+   "ar": "وَلَا تَرْكَنُوٓا۟ إِلَى ٱلَّذِينَ ظَلَمُوا۟",
+   "en": "And do not incline toward those who do wrong,"
+  },
+  {
+   "start": 5.75,
+   "end": 9.65,
+   "ar": "فَتَمَسَّكُمُ ٱلنَّارُ",
+   "en": "lest you be touched by the Fire,"
+  },
+  {
+   "start": 9.65,
+   "end": 18.9,
+   "ar": "وَمَا لَكُم مِّن دُونِ ٱللَّهِ مِنْ أَوْلِيَآءَ",
+   "en": "and you would not have other than Allah any protectors;"
+  },
+  {
+   "start": 18.9,
+   "end": 22.2,
+   "ar": "ثُمَّ لَا تُنصَرُونَ",
+   "en": "then you would not be helped."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c3.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/i3b.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
