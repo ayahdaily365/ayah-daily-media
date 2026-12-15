@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/a/v5t.mp3",
+ "out": "/home/claude/work/out/n5.mp4",
+ "surah_en": "Ash-Shura",
+ "surah_ar": "الشورى",
+ "ref": "42:41",
+ "reciter_en": "Minshawi (Mujawwad)",
+ "hook": "Stood up after being wronged?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 12.45,
+   "ar": "وَلَمَنِ ٱنتَصَرَ بَعْدَ ظُلْمِهِۦ",
+   "en": "And whoever retaliates after having been wronged -"
+  },
+  {
+   "start": 12.45,
+   "end": 23.3,
+   "ar": "فَأُو۟لَـٰٓئِكَ مَا عَلَيْهِم مِّن سَبِيلٍ",
+   "en": "those have not upon them any cause for blame."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c5.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/n8.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/a/v4.mp3",
+ "out": "/home/claude/work/out/n4.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:281",
+ "reciter_en": "Fares Abbad",
+ "hook": "No one will be wronged that Day",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.35,
+   "ar": "وَٱتَّقُوا۟ يَوْمًا تُرْجَعُونَ فِيهِ إِلَى ٱللَّهِ",
+   "en": "And fear a Day when you will be returned to Allah."
+  },
+  {
+   "start": 7.35,
+   "end": 12.2,
+   "ar": "ثُمَّ تُوَفَّىٰ كُلُّ نَفْسٍ مَّا كَسَبَتْ",
+   "en": "Then every soul will be compensated for what it earned,"
+  },
+  {
+   "start": 12.2,
+   "end": 16.0,
+   "ar": "وَهُمْ لَا يُظْلَمُونَ",
+   "en": "and they will not be wronged."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c4.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/n1.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

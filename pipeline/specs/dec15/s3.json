@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/a/v2.mp3",
+ "out": "/home/claude/work/out/n3.mp4",
+ "surah_en": "Ibrahim",
+ "surah_ar": "إبراهيم",
+ "ref": "14:14",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "The tyrants fall. The patient remain.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.25,
+   "ar": "وَلَنُسْكِنَنَّكُمُ ٱلْأَرْضَ مِنۢ بَعْدِهِمْ",
+   "en": "And We will surely cause you to dwell in the land after them."
+  },
+  {
+   "start": 5.25,
+   "end": 11.7,
+   "ar": "ذَٰلِكَ لِمَنْ خَافَ مَقَامِى وَخَافَ وَعِيدِ",
+   "en": "That is for he who fears My position and fears My threat."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c3.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/n6.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

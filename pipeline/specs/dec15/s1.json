@@ -1,0 +1,49 @@
+{
+ "audio": "/home/claude/work/a/v1t.mp3",
+ "out": "/home/claude/work/out/n1.mp4",
+ "surah_en": "Yusuf",
+ "surah_ar": "يوسف",
+ "ref": "12:83",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Still waiting for a miracle?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.75,
+   "ar": "قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا",
+   "en": "He said, \"Rather, your souls have enticed you to something,"
+  },
+  {
+   "start": 6.75,
+   "end": 11.1,
+   "ar": "فَصَبْرٌ جَمِيلٌ",
+   "en": "so patience is most fitting."
+  },
+  {
+   "start": 11.1,
+   "end": 18.15,
+   "ar": "عَسَى ٱللَّهُ أَن يَأْتِيَنِى بِهِمْ جَمِيعًا",
+   "en": "Perhaps Allah will bring them to me all together."
+  },
+  {
+   "start": 18.15,
+   "end": 25.0,
+   "ar": "إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+   "en": "Indeed, it is He who is the Knowing, the Wise.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c1.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/n7.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
