@@ -1,0 +1,44 @@
+{
+ "audio": "/home/claude/work/a/040017.mp3",
+ "out": "/home/claude/work/out/s5.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:17",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "A Day with no injustice.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.1,
+   "ar": "ٱلْيَوْمَ تُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ",
+   "en": "This Day every soul will be recompensed for what it earned."
+  },
+  {
+   "start": 6.1,
+   "end": 8.8,
+   "ar": "لَا ظُلْمَ ٱلْيَوْمَ",
+   "en": "No injustice today!"
+  },
+  {
+   "start": 8.8,
+   "end": 13.36,
+   "ar": "إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+   "en": "Indeed, Allah is swift in account."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c_scale.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/f9.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/img/f8.jpg"
+}

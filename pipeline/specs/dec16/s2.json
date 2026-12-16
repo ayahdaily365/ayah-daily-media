@@ -1,0 +1,44 @@
+{
+ "audio": "/home/claude/work/a/016096.mp3",
+ "out": "/home/claude/work/out/s2.mp4",
+ "surah_en": "An-Nahl",
+ "surah_ar": "النحل",
+ "ref": "16:96",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "Everything you have will fade...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.55,
+   "ar": "مَا عِندَكُمْ يَنفَدُ ۖ وَمَا عِندَ ٱللَّهِ بَاقٍ",
+   "en": "Whatever you have will end, but what Allah has is lasting."
+  },
+  {
+   "start": 5.55,
+   "end": 11.5,
+   "ar": "وَلَنَجْزِيَنَّ ٱلَّذِينَ صَبَرُوٓا۟ أَجْرَهُم",
+   "en": "And We will surely give those who were patient their reward"
+  },
+  {
+   "start": 11.5,
+   "end": 18.9,
+   "ar": "بِأَحْسَنِ مَا كَانُوا۟ يَعْمَلُونَ",
+   "en": "according to the best of what they used to do."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c_hand.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/f2.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/img/f3.jpg"
+}

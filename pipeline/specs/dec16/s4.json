@@ -1,0 +1,44 @@
+{
+ "audio": "/home/claude/work/a/022048.mp3",
+ "out": "/home/claude/work/out/s4.mp4",
+ "surah_en": "Al-Hajj",
+ "surah_ar": "الحج",
+ "ref": "22:48",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Why do the oppressors seem to win?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.95,
+   "ar": "وَكَأَيِّن مِّن قَرْيَةٍ أَمْلَيْتُ لَهَا وَهِىَ ظَالِمَةٌ",
+   "en": "And for how many a city did I prolong enjoyment while it was committing wrong."
+  },
+  {
+   "start": 6.95,
+   "end": 8.6,
+   "ar": "ثُمَّ أَخَذْتُهَا",
+   "en": "Then I seized it,"
+  },
+  {
+   "start": 8.6,
+   "end": 12.3,
+   "ar": "وَإِلَىَّ ٱلْمَصِيرُ",
+   "en": "and to Me is the final destination."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/img/c_storm.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/img/f0.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/img/f1.jpg"
+}
