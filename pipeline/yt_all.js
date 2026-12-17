@@ -43,7 +43,7 @@ async function ytAll(job){
     deep(picker,'#datepicker-trigger, ytcp-dropdown-trigger')[0].click();
     const cal=await poll(()=>deep(document,'ytcp-scrollable-calendar').find(vis),8000); if(!cal) continue;
     await S(600);
-    const months=deep(cal,'.calendar-month, ytcp-calendar-month').filter(vis);
+    const months=deep(cal,'.calendar-month'); // no vis filter: index 0 = current month
     const root=months.length?months[job.monthIdx||0]:cal;
     const day=deep(root,'span.calendar-day').find(s=>norm(s.textContent)===job.day); if(day) day.click(); await S(900);
     const dtxt=norm(picker.innerText.split('\n')[0]); if(dtxt.includes(' '+job.day+',')) break;

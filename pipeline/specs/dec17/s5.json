@@ -1,0 +1,38 @@
+{
+ "audio": "/home/claude/work/dec17/028083_Fares_Abbad_64kbps.mp3",
+ "out": "/home/claude/work/out/s5.mp4",
+ "surah_en": "Al-Qasas",
+ "surah_ar": "القصص",
+ "ref": "28:83",
+ "reciter_en": "Fares Abbad",
+ "hook": "Who really wins in the end?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.35,
+   "ar": "تِلْكَ ٱلدَّارُ ٱلْـَٔاخِرَةُ نَجْعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوًّا فِى ٱلْأَرْضِ وَلَا فَسَادًا",
+   "en": "That home of the Hereafter We assign to those who do not desire exaltedness upon the earth or corruption."
+  },
+  {
+   "start": 10.35,
+   "end": 14.5,
+   "ar": "وَٱلْعَـٰقِبَةُ لِلْمُتَّقِينَ",
+   "en": "And the best outcome is for the righteous."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec17/img/c_door.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec17/img/i9.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/dec17/img/i0.jpg"
+}

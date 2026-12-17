@@ -1,0 +1,44 @@
+{
+ "audio": "/home/claude/work/dec17/003196-197.mp3",
+ "out": "/home/claude/work/out/s2.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:196-197",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Do they seem to be winning?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.5,
+   "ar": "لَا يَغُرَّنَّكَ تَقَلُّبُ ٱلَّذِينَ كَفَرُوا۟ فِى ٱلْبِلَـٰدِ",
+   "en": "Be not deceived by the movement of the disbelievers throughout the land."
+  },
+  {
+   "start": 8.5,
+   "end": 17.8,
+   "ar": "مَتَـٰعٌ قَلِيلٌ ثُمَّ مَأْوَىٰهُمْ جَهَنَّمُ",
+   "en": "It is but a small enjoyment; then their final refuge is Hell,"
+  },
+  {
+   "start": 17.8,
+   "end": 21.5,
+   "ar": "وَبِئْسَ ٱلْمِهَادُ",
+   "en": "and wretched is the resting place."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec17/img/c_palace.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec17/img/i5.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/dec17/img/i6.jpg"
+}

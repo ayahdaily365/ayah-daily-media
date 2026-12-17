@@ -1,0 +1,38 @@
+{
+ "audio": "/home/claude/work/dec17/004028_trim.mp3",
+ "out": "/home/claude/work/out/s3.mp4",
+ "surah_en": "An-Nisa",
+ "surah_ar": "النساء",
+ "ref": "4:28",
+ "reciter_en": "Minshawi (Mujawwad)",
+ "hook": "Too tired to carry it all?",
+ "segments": [
+  {
+   "start": 0.2,
+   "end": 6.45,
+   "ar": "يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمْ",
+   "en": "And Allah wants to lighten for you your difficulties;"
+  },
+  {
+   "start": 6.45,
+   "end": 18.6,
+   "ar": "وَخُلِقَ ٱلْإِنسَـٰنُ ضَعِيفًا",
+   "en": "and mankind was created weak."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec17/img/c_feather_d.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec17/img/i4.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/dec17/img/i3.jpg"
+}

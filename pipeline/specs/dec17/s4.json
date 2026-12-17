@@ -1,0 +1,38 @@
+{
+ "audio": "/home/claude/work/dec17/014046_ahmed_ibn_ali_al_ajamy_128kbps.mp3",
+ "out": "/home/claude/work/out/s4.mp4",
+ "surah_en": "Ibrahim",
+ "surah_ar": "إبراهيم",
+ "ref": "14:46",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "They plotted against you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.65,
+   "ar": "وَقَدْ مَكَرُوا۟ مَكْرَهُمْ وَعِندَ ٱللَّهِ مَكْرُهُمْ",
+   "en": "And they had planned their plan, but with Allah is their plan,"
+  },
+  {
+   "start": 6.65,
+   "end": 14.8,
+   "ar": "وَإِن كَانَ مَكْرُهُمْ لِتَزُولَ مِنْهُ ٱلْجِبَالُ",
+   "en": "even if their plan had been sufficient to do away with the mountains."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec17/img/c_mountain.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec17/img/i1.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/dec17/img/i2.jpg"
+}

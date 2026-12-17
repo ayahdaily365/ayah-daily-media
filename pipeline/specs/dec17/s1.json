@@ -1,0 +1,38 @@
+{
+ "audio": "/home/claude/work/dec17/042028_Muhammad_Jibreel_128kbps.mp3",
+ "out": "/home/claude/work/out/s1.mp4",
+ "surah_en": "Ash-Shura",
+ "surah_ar": "الشورى",
+ "ref": "42:28",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "When you've lost all hope…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.2,
+   "ar": "وَهُوَ ٱلَّذِى يُنَزِّلُ ٱلْغَيْثَ مِنۢ بَعْدِ مَا قَنَطُوا۟ وَيَنشُرُ رَحْمَتَهُۥ",
+   "en": "And it is He who sends down the rain after they had despaired and spreads His mercy."
+  },
+  {
+   "start": 10.2,
+   "end": 14.2,
+   "ar": "وَهُوَ ٱلْوَلِىُّ ٱلْحَمِيدُ",
+   "en": "And He is the Protector, the Praiseworthy."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec17/img/c_rain.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec17/img/i7.jpg",
+   "start": 8.0,
+   "end": 30,
+   "move": "out"
+  }
+ ],
+ "hook_fallback": "/home/claude/work/dec17/img/i8.jpg"
+}
