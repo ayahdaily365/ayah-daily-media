@@ -14,6 +14,8 @@ async function ytAll(job){
     else { let off=0, s=null, e=null; for(const t of tn){const L=t.length; if(!s&&start<=off+L){r.setStart(t,start-off); s=1;} if(!e&&end<=off+L){r.setEnd(t,end-off); e=1;} off+=L;} }
     sel.removeAllRanges(); sel.addRange(r);
     const dt=new DataTransfer(); dt.setData('text/plain',text); el.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true})); }
+  // close leftover dialogs
+  deep(document,'ytcp-button,button').filter(b=>vis(b)&&/^close$/i.test(norm(b.innerText))).forEach(b=>b.click()); await S(800);
   // open
   let inp=deep(document,'input[type=file][name=Filedata]')[0];
   if(!inp){ const b=deep(document,'ytcp-button,button').find(x=>/upload videos/i.test(x.innerText||'')&&vis(x));
@@ -36,7 +38,7 @@ async function ytAll(job){
   deep(document,'ytcp-uploads-dialog #second-container-expand-button')[0].click(); await S(1500);
   const picker=deep(document,'ytcp-uploads-dialog ytcp-datetime-picker')[0];
   const tin=deep(picker,'input').find(i=>/AM|PM/.test(i.value)); tin.focus(); tin.click(); await S(1000);
-  const it=deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)); if(!it) return {err:'no time item',log}; it.click(); await S(800);
+  const it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),8000); if(!it) return {err:'no time item',log}; it.click(); await S(800);
   for(let k=0;k<3;k++){
     deep(picker,'#datepicker-trigger, ytcp-dropdown-trigger')[0].click();
     const cal=await poll(()=>deep(document,'ytcp-scrollable-calendar').find(vis),8000); if(!cal) continue;
