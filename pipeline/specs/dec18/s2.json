@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/dec18/a2.mp3",
+ "out": "/home/claude/work/out/s2.mp4",
+ "surah_en": "Al-Furqan",
+ "surah_ar": "الفرقان",
+ "ref": "25:75",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Your patience is being counted",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.8,
+   "ar": "أُو۟لَـٰٓئِكَ يُجْزَوْنَ ٱلْغُرْفَةَ بِمَا صَبَرُوا۟",
+   "en": "Those will be awarded the Chamber for what they patiently endured,"
+  },
+  {
+   "start": 6.8,
+   "end": 16.8,
+   "ar": "وَيُلَقَّوْنَ فِيهَا تَحِيَّةً وَسَلَـٰمًا",
+   "en": "and they will be received therein with greetings and words of peace."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec18/img/c_bridge_d.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec18/img/i0.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

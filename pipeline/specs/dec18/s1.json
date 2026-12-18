@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/dec18/a1.mp3",
+ "out": "/home/claude/work/out/s1.mp4",
+ "surah_en": "Fatir",
+ "surah_ar": "فاطر",
+ "ref": "35:34",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "One day, all your sadness will be gone",
+ "segments": [
+  {
+   "start": 0,
+   "end": 11.8,
+   "ar": "وَقَالُوا۟ ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَذْهَبَ عَنَّا ٱلْحَزَنَ",
+   "en": "And they will say, \"Praise to Allah, who has removed from us all sorrow."
+  },
+  {
+   "start": 11.8,
+   "end": 17.4,
+   "ar": "إِنَّ رَبَّنَا لَغَفُورٌ شَكُورٌ",
+   "en": "Indeed, our Lord is Forgiving and Appreciative.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec18/img/c_boat.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec18/img/i2.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

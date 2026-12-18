@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/dec18/a5.mp3",
+ "out": "/home/claude/work/out/s5.mp4",
+ "surah_en": "Az-Zukhruf",
+ "surah_ar": "الزخرف",
+ "ref": "43:68-69",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "For the one who can’t sleep tonight",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.1,
+   "ar": "يَـٰعِبَادِ لَا خَوْفٌ عَلَيْكُمُ ٱلْيَوْمَ",
+   "en": "O My servants, no fear will there be concerning you this Day,"
+  },
+  {
+   "start": 5.1,
+   "end": 9.95,
+   "ar": "وَلَآ أَنتُمْ تَحْزَنُونَ",
+   "en": "nor will you grieve,"
+  },
+  {
+   "start": 9.95,
+   "end": 17.6,
+   "ar": "ٱلَّذِينَ ءَامَنُوا۟ بِـَٔايَـٰتِنَا وَكَانُوا۟ مُسْلِمِينَ",
+   "en": "You who believed in Our verses and were Muslims."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec18/img/c_moon.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec18/img/i7.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

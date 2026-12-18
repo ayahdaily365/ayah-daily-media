@@ -1,0 +1,49 @@
+{
+ "audio": "/home/claude/work/dec18/a4.mp3",
+ "out": "/home/claude/work/out/s4.mp4",
+ "surah_en": "Al-Humazah",
+ "surah_ar": "الهمزة",
+ "ref": "104:1-4",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "To the one who mocks others…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.37,
+   "ar": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ",
+   "en": "Woe to every scorner and mocker"
+  },
+  {
+   "start": 4.37,
+   "end": 8.87,
+   "ar": "ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ",
+   "en": "Who collects wealth and continuously counts it."
+  },
+  {
+   "start": 8.87,
+   "end": 14.9,
+   "ar": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+   "en": "He thinks that his wealth will make him immortal."
+  },
+  {
+   "start": 14.9,
+   "end": 20.4,
+   "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+   "en": "No! He will surely be thrown into the Crusher."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec18/img/c_gold.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec18/img/i5.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

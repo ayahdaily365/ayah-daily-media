@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/dec18/a3.mp3",
+ "out": "/home/claude/work/out/s3.mp4",
+ "surah_en": "Al-Ma'un",
+ "surah_ar": "الماعون",
+ "ref": "107:1-3",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "He turned the orphan away…",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.51,
+   "ar": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+   "en": "Have you seen the one who denies the Recompense?"
+  },
+  {
+   "start": 4.51,
+   "end": 8.15,
+   "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+   "en": "For that is the one who drives away the orphan"
+  },
+  {
+   "start": 8.15,
+   "end": 12.8,
+   "ar": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+   "en": "And does not encourage the feeding of the poor."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec18/img/c_door.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec18/img/i9.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
