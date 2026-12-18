@@ -1,6 +1,6 @@
 // Fully-JS YouTube Studio scheduler (no real input). Run on studio.youtube.com/channel/<id>/videos/short?authuser=1
 // job = {blob (or url), filename, title, caption, day:'27', time:'8:30 PM'}; date must be in the current month shown first in the calendar
-// (for the next month set job.monthIdx=1). Start without awaiting: window.__r=null; ytAll(job).then(r=>window.__r=r,e=>window.__r={err:''+e}); then poll window.__r.
+// (for the next month set job.monthIdx=1 and job.mon='Jan'). Start without awaiting: window.__r=null; ytAll(job).then(r=>window.__r=r,e=>window.__r={err:''+e}); then poll window.__r.
 async function ytAll(job){
   const S=ms=>new Promise(r=>setTimeout(r,ms));
   function deep(root, sel, out=[]) { root.querySelectorAll(sel).forEach(e=>out.push(e)); root.querySelectorAll('*').forEach(e=>{ if(e.shadowRoot) deep(e.shadowRoot, sel, out); }); return out; }
@@ -14,7 +14,8 @@ async function ytAll(job){
     else { let off=0, s=null, e=null; for(const t of tn){const L=t.length; if(!s&&start<=off+L){r.setStart(t,start-off); s=1;} if(!e&&end<=off+L){r.setEnd(t,end-off); e=1;} off+=L;} }
     sel.removeAllRanges(); sel.addRange(r);
     const dt=new DataTransfer(); dt.setData('text/plain',text); el.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true})); }
-  // close leftover dialogs
+  // close leftover dialogs (the 'Video scheduled' one can appear late)
+  await poll(()=>deep(document,'ytcp-video-share-dialog,tp-yt-paper-dialog').filter(vis).some(d=>/set to public/i.test(d.innerText)),job.first?10:6000);
   deep(document,'ytcp-button,button').filter(b=>vis(b)&&/^close$/i.test(norm(b.innerText))).forEach(b=>b.click()); await S(800);
   // open
   let inp=deep(document,'input[type=file][name=Filedata]')[0];
@@ -38,7 +39,7 @@ async function ytAll(job){
   deep(document,'ytcp-uploads-dialog #second-container-expand-button')[0].click(); await S(1500);
   const picker=deep(document,'ytcp-uploads-dialog ytcp-datetime-picker')[0];
   const tin=deep(picker,'input').find(i=>/AM|PM/.test(i.value)); tin.focus(); tin.click(); await S(1000);
-  const it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),8000); if(!it) return {err:'no time item',log}; it.click(); await S(800);
+  let it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),8000); if(!it){ for(let k=0;k<3&&!it;k++){ tin.focus(); tin.click(); it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),5000); } } if(!it) return {err:'no time item',log}; it.click(); await S(800);
   for(let k=0;k<3;k++){
     deep(picker,'#datepicker-trigger, ytcp-dropdown-trigger')[0].click();
     const cal=await poll(()=>deep(document,'ytcp-scrollable-calendar').find(vis),8000); if(!cal) continue;
@@ -46,10 +47,10 @@ async function ytAll(job){
     const months=deep(cal,'.calendar-month'); // no vis filter: index 0 = current month
     const root=months.length?months[job.monthIdx||0]:cal;
     const day=deep(root,'span.calendar-day').find(s=>norm(s.textContent)===job.day); if(day) day.click(); await S(900);
-    const dtxt=norm(picker.innerText.split('\n')[0]); if(dtxt.includes(' '+job.day+',')) break;
+    const dtxt=norm(picker.innerText.split('\n')[0]); if(dtxt.includes((job.mon||'')+' '+job.day+',')) break;
   }
   const when=norm(picker.innerText.split('\n')[0])+' '+norm(tin.value); log.push('when '+when);
-  if(norm(tin.value)!==job.time || !when.includes(' '+job.day+',')) return {err:'date/time not set',log};
+  if(norm(tin.value)!==job.time || !when.includes((job.mon||'')+' '+job.day+',')) return {err:'date/time not set',log};
   deep(document,'ytcp-uploads-dialog ytcp-button#done-button')[0].click();
   const dlg=await poll(()=>deep(document,'tp-yt-paper-dialog, ytcp-video-share-dialog').filter(vis).find(d=>/scheduled|published|processing/i.test(d.innerText)),30000);
   let link=''; if(dlg){ const a=deep(dlg,'a').find(a=>/youtu/.test(a.href)); link=a?a.href:''; }
