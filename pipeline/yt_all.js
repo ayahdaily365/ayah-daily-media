@@ -25,7 +25,7 @@ async function ytAll(job){
   if(!inp) return {err:'no file input'};
   const blob=job.blob||await (await fetch(job.url)).blob(); log.push('size '+blob.size); if(blob.size<100000) return {err:'blob too small '+blob.size};
   const dt=new DataTransfer(); dt.items.add(new File([blob], job.filename, {type:'video/mp4'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
-  const boxes=await poll(()=>{const b=deep(document,'ytcp-uploads-dialog #textbox').filter(vis); return b.length>=2?b:null;},30000);
+  const boxes=await poll(()=>{const b=deep(document,'ytcp-uploads-dialog #textbox').filter(vis); return b.length>=2?b:null;},90000);
   if(!boxes) return {err:'no textboxes',log};
   await S(2500);
   const tb=boxes[0]; paste(tb,job.title,0,tb.innerText.length); await S(800);
@@ -39,10 +39,10 @@ async function ytAll(job){
   deep(document,'ytcp-uploads-dialog #second-container-expand-button')[0].click(); await S(1500);
   const picker=deep(document,'ytcp-uploads-dialog ytcp-datetime-picker')[0];
   const tin=deep(picker,'input').find(i=>/AM|PM/.test(i.value)); tin.focus(); tin.click(); await S(1000);
-  let it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),8000); if(!it){ for(let k=0;k<3&&!it;k++){ tin.focus(); tin.click(); it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),5000); } } if(!it) return {err:'no time item',log}; it.click(); await S(800);
+  let it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),8000); if(!it){ for(let k=0;k<3&&!it;k++){ tin.focus(); tin.click(); it=await poll(()=>deep(document,'tp-yt-paper-item').find(i=>norm(i.textContent)===job.time&&vis(i)),12000); } } if(!it) return {err:'no time item',log}; it.click(); await S(800);
   for(let k=0;k<3;k++){
-    deep(picker,'#datepicker-trigger, ytcp-dropdown-trigger')[0].click();
-    const cal=await poll(()=>deep(document,'ytcp-scrollable-calendar').find(vis),8000); if(!cal) continue;
+    let cal=deep(document,'ytcp-scrollable-calendar').find(vis); // clicking the trigger while it is open closes it
+    if(!cal){ deep(picker,'#datepicker-trigger, ytcp-dropdown-trigger')[0].click(); cal=await poll(()=>deep(document,'ytcp-scrollable-calendar').find(vis),12000); } if(!cal) continue;
     await S(600);
     const months=deep(cal,'.calendar-month'); // no vis filter: index 0 = current month
     const root=months.length?months[job.monthIdx||0]:cal;
