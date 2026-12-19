@@ -1,0 +1,49 @@
+{
+ "audio": "/home/claude/work/dec19/a1.mp3",
+ "out": "/home/claude/work/out/d19_1.mp4",
+ "surah_en": "Al-Fajr",
+ "surah_ar": "الفجر",
+ "ref": "89:27-30",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "If your heart is tired, listen",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.6,
+   "ar": "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ",
+   "en": "\"O reassured soul,"
+  },
+  {
+   "start": 7.6,
+   "end": 15.3,
+   "ar": "ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً",
+   "en": "Return to your Lord, well-pleased and pleasing to Him,"
+  },
+  {
+   "start": 15.3,
+   "end": 18.2,
+   "ar": "فَٱدْخُلِى فِى عِبَـٰدِى",
+   "en": "And enter among My righteous servants"
+  },
+  {
+   "start": 18.2,
+   "end": 23.6,
+   "ar": "وَٱدْخُلِى جَنَّتِى",
+   "en": "And enter My Paradise.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec19/img/c8.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec19/img/r4.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

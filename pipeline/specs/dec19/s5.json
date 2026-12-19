@@ -1,0 +1,49 @@
+{
+ "audio": "/home/claude/work/dec19/a5.mp3",
+ "out": "/home/claude/work/out/d19_5.mp4",
+ "surah_en": "Al-Insan",
+ "surah_ar": "الإنسان",
+ "ref": "76:8-9",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "They fed the weak and asked for nothing",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.8,
+   "ar": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ",
+   "en": "And they give food in spite of love for it"
+  },
+  {
+   "start": 3.8,
+   "end": 9.45,
+   "ar": "مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+   "en": "to the needy, the orphan, and the captive,"
+  },
+  {
+   "start": 9.45,
+   "end": 15.6,
+   "ar": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ",
+   "en": "\"We feed you only for the face [i.e., approval] of Allah."
+  },
+  {
+   "start": 15.6,
+   "end": 25.3,
+   "ar": "لَا نُرِيدُ مِنكُمْ جَزَآءً وَلَا شُكُورًا",
+   "en": "We wish not from you reward or gratitude.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec19/img/c5.mp4",
+   "start": 0,
+   "end": 9.5,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec19/img/r9.jpg",
+   "start": 9.5,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

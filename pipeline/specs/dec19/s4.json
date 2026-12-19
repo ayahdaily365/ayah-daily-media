@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/dec19/a4t.mp3",
+ "out": "/home/claude/work/out/d19_4.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:64",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "Who saves you from every distress?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.9,
+   "ar": "قُلِ ٱللَّهُ يُنَجِّيكُم مِّنْهَا",
+   "en": "Say, \"It is Allah who saves you from it"
+  },
+  {
+   "start": 3.9,
+   "end": 6.3,
+   "ar": "وَمِن كُلِّ كَرْبٍ",
+   "en": "and from every distress;"
+  },
+  {
+   "start": 6.3,
+   "end": 12.5,
+   "ar": "ثُمَّ أَنتُمْ تُشْرِكُونَ",
+   "en": "then you still associate others with Him.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec19/img/c7.mp4",
+   "start": 0,
+   "end": 6.6,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec19/img/r6.jpg",
+   "start": 6.6,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

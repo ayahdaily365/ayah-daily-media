@@ -1,0 +1,37 @@
+{
+ "audio": "/home/claude/work/dec19/a3.mp3",
+ "out": "/home/claude/work/out/d19_3.mp4",
+ "surah_en": "Ad-Dukhan",
+ "surah_ar": "الدخان",
+ "ref": "44:29",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "No one cried when the tyrants fell",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.2,
+   "ar": "فَمَا بَكَتْ عَلَيْهِمُ ٱلسَّمَآءُ وَٱلْأَرْضُ",
+   "en": "And the heaven and earth wept not for them,"
+  },
+  {
+   "start": 5.2,
+   "end": 10.4,
+   "ar": "وَمَا كَانُوا۟ مُنظَرِينَ",
+   "en": "nor were they reprieved."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec19/img/c1.mp4",
+   "start": 0,
+   "end": 5.7,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec19/img/r0.jpg",
+   "start": 5.7,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

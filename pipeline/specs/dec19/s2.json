@@ -1,0 +1,43 @@
+{
+ "audio": "/home/claude/work/dec19/a2.mp3",
+ "out": "/home/claude/work/out/d19_2.mp4",
+ "surah_en": "Ash-Shu'ara",
+ "surah_ar": "الشعراء",
+ "ref": "26:78-80",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "When you are sick and tired",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.6,
+   "ar": "ٱلَّذِى خَلَقَنِى فَهُوَ يَهْدِينِ",
+   "en": "Who created me, and He guides me."
+  },
+  {
+   "start": 3.6,
+   "end": 7.6,
+   "ar": "وَٱلَّذِى هُوَ يُطْعِمُنِى وَيَسْقِينِ",
+   "en": "And it is He who feeds me and gives me drink."
+  },
+  {
+   "start": 7.6,
+   "end": 12.4,
+   "ar": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+   "en": "And when I am ill, it is He who cures me."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/home/claude/work/dec19/img/c3.mp4",
+   "start": 0,
+   "end": 6.4,
+   "move": "in"
+  },
+  {
+   "path": "/home/claude/work/dec19/img/r2.jpg",
+   "start": 6.4,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
