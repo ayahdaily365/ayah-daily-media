@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec20/a5.mp3",
+ "out": "/root/work/out/d20_4.mp4",
+ "surah_en": "An-Nahl",
+ "surah_ar": "النحل",
+ "ref": "16:128",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Allah is with people like this",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.75,
+   "ar": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟",
+   "en": "Indeed, Allah is with those who fear Him"
+  },
+  {
+   "start": 6.75,
+   "end": 10.4,
+   "ar": "وَّٱلَّذِينَ هُم مُّحْسِنُونَ",
+   "en": "and those who are doers of good."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec20/img/c5.mp4",
+   "start": 0,
+   "end": 5.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec20/img/f9.jpg",
+   "start": 5.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

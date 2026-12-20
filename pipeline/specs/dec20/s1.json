@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec20/a3.mp3",
+ "out": "/root/work/out/d20_1.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:105",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "Who inherits the land in the end?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.8,
+   "ar": "وَلَقَدْ كَتَبْنَا فِى ٱلزَّبُورِ مِنۢ بَعْدِ ٱلذِّكْرِ",
+   "en": "And We have already written in the Book of Psalms after the mention"
+  },
+  {
+   "start": 5.8,
+   "end": 13.7,
+   "ar": "أَنَّ ٱلْأَرْضَ يَرِثُهَا عِبَادِىَ ٱلصَّـٰلِحُونَ",
+   "en": "that the land (of Paradise) is inherited by My righteous servants."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec20/img/c3.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec20/img/f3.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

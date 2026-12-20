@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec20/a1.mp3",
+ "out": "/root/work/out/d20_2.mp4",
+ "surah_en": "Ibrahim",
+ "surah_ar": "إبراهيم",
+ "ref": "14:12",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "When they hurt you for believing",
+ "segments": [
+  {
+   "start": 0,
+   "end": 8.9,
+   "ar": "وَمَا لَنَآ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدْ هَدَىٰنَا سُبُلَنَا",
+   "en": "\"And why should we not rely upon Allah while He has guided us to our ways?"
+  },
+  {
+   "start": 8.9,
+   "end": 16.0,
+   "ar": "وَلَنَصْبِرَنَّ عَلَىٰ مَآ ءَاذَيْتُمُونَا",
+   "en": "And we will surely be patient against whatever harm you cause us."
+  },
+  {
+   "start": 16.0,
+   "end": 23.2,
+   "ar": "وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُتَوَكِّلُونَ",
+   "en": "And upon Allah let those who would rely, rely.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec20/img/c1.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec20/img/f7.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

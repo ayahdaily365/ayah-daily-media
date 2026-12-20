@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec20/a4.mp3",
+ "out": "/root/work/out/d20_3.mp4",
+ "surah_en": "Al-Muddaththir",
+ "surah_ar": "المدثر",
+ "ref": "74:38-42",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Every soul is held by its deeds",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.3,
+   "ar": "كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ",
+   "en": "Every soul, for what it has earned, will be retained,"
+  },
+  {
+   "start": 4.3,
+   "end": 8.4,
+   "ar": "إِلَّآ أَصْحَـٰبَ ٱلْيَمِينِ",
+   "en": "Except the companions of the right,"
+  },
+  {
+   "start": 8.4,
+   "end": 15.5,
+   "ar": "فِى جَنَّـٰتٍ يَتَسَآءَلُونَ عَنِ ٱلْمُجْرِمِينَ",
+   "en": "In gardens, questioning each other about the criminals:"
+  },
+  {
+   "start": 15.5,
+   "end": 18.4,
+   "ar": "مَا سَلَكَكُمْ فِى سَقَرَ",
+   "en": "\"What put you into Saqar?\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec20/img/f2.jpg",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec20/img/f1.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

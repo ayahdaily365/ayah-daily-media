@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec20/a2.mp3",
+ "out": "/root/work/out/d20_5.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:169",
+ "reciter_en": "Fares Abbad",
+ "hook": "Never think of them as dead",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.1,
+   "ar": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا",
+   "en": "And never think of those who have been killed in the cause of Allah as dead."
+  },
+  {
+   "start": 7.1,
+   "end": 13.9,
+   "ar": "بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ",
+   "en": "Rather, they are alive with their Lord, receiving provision."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec20/img/c2.mp4",
+   "start": 0,
+   "end": 7.8,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec20/img/f5.jpg",
+   "start": 7.8,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
