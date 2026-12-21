@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec21/a5.mp3",
+ "out": "/root/work/dec21/out/v5.mp4",
+ "surah_en": "Yunus",
+ "surah_ar": "يونس",
+ "ref": "10:85-86",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "The du'a of the oppressed",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.75,
+   "ar": "فَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا",
+   "en": "So they said, \"Upon Allah do we rely."
+  },
+  {
+   "start": 3.75,
+   "end": 10.58,
+   "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "en": "Our Lord, make us not (objects of) trial for the wrongdoing people"
+  },
+  {
+   "start": 10.58,
+   "end": 16.8,
+   "ar": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+   "en": "and save us by Your mercy from the disbelieving people.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec21/img/c5.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec21/img/f8.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

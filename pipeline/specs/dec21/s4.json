@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec21/a4.mp3",
+ "out": "/root/work/dec21/out/v4.mp4",
+ "surah_en": "Al-Furqan",
+ "surah_ar": "الفرقان",
+ "ref": "25:63",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "When the ignorant insult you",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.1,
+   "ar": "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا",
+   "en": "And the servants of the Most Merciful are those who walk upon the earth easily,"
+  },
+  {
+   "start": 6.1,
+   "end": 11.7,
+   "ar": "وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًا",
+   "en": "and when the ignorant address them (harshly), they say (words of) peace."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec21/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec21/img/f6.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec21/a3.mp3",
+ "out": "/root/work/dec21/out/v3.mp4",
+ "surah_en": "Al-Qasas",
+ "surah_ar": "القصص",
+ "ref": "28:21",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "A du'a when you are afraid",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.9,
+   "ar": "فَخَرَجَ مِنْهَا خَآئِفًا يَتَرَقَّبُ",
+   "en": "So he left it, fearful and anticipating."
+  },
+  {
+   "start": 6.9,
+   "end": 13.3,
+   "ar": "قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "en": "He said, \"My Lord, save me from the wrongdoing people.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec21/img/c3.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec21/img/f4.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
