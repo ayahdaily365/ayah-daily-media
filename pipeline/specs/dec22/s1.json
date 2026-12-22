@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec22/a1.mp3",
+ "out": "/root/work/dec22/out/v1.mp4",
+ "surah_en": "Ash-Shu'ara",
+ "surah_ar": "الشعراء",
+ "ref": "26:227",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "The oppressors will know their end",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.7,
+   "ar": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ",
+   "en": "Except those who believe and do righteous deeds"
+  },
+  {
+   "start": 7.7,
+   "end": 16.6,
+   "ar": "وَذَكَرُوا۟ ٱللَّهَ كَثِيرًا وَٱنتَصَرُوا۟ مِنۢ بَعْدِ مَا ظُلِمُوا۟",
+   "en": "and remember Allah often and defend [the Muslims] after they were wronged."
+  },
+  {
+   "start": 16.6,
+   "end": 29.6,
+   "ar": "وَسَيَعْلَمُ ٱلَّذِينَ ظَلَمُوٓا۟ أَىَّ مُنقَلَبٍ يَنقَلِبُونَ",
+   "en": "And those who have wronged are going to know to what [kind of] return they will be returned."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec22/img/c1.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec22/img/s1.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

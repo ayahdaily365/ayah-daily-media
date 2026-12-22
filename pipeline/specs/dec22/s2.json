@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec22/a2.mp3",
+ "out": "/root/work/dec22/out/v2.mp4",
+ "surah_en": "Muhammad",
+ "surah_ar": "محمد",
+ "ref": "47:35",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Do not weaken. Allah is with you",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.8,
+   "ar": "فَلَا تَهِنُوا۟ وَتَدْعُوٓا۟ إِلَى ٱلسَّلْمِ",
+   "en": "So do not weaken and call for peace"
+  },
+  {
+   "start": 3.8,
+   "end": 7.7,
+   "ar": "وَأَنتُمُ ٱلْأَعْلَوْنَ وَٱللَّهُ مَعَكُمْ",
+   "en": "while you are superior; and Allah is with you"
+  },
+  {
+   "start": 7.7,
+   "end": 11.2,
+   "ar": "وَلَن يَتِرَكُمْ أَعْمَـٰلَكُمْ",
+   "en": "and will never deprive you of [the reward of] your deeds."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec22/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec22/img/s2.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

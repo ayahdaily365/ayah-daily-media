@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec22/a5.mp3",
+ "out": "/root/work/dec22/out/v5.mp4",
+ "surah_en": "Al-Isra",
+ "surah_ar": "الإسراء",
+ "ref": "17:82",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "The Quran heals what hurts",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.66,
+   "ar": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَآءٌ",
+   "en": "And We send down of the Qur'an that which is healing"
+  },
+  {
+   "start": 7.66,
+   "end": 10.55,
+   "ar": "وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+   "en": "and mercy for the believers,"
+  },
+  {
+   "start": 10.55,
+   "end": 16.4,
+   "ar": "وَلَا يَزِيدُ ٱلظَّـٰلِمِينَ إِلَّا خَسَارًا",
+   "en": "but it does not increase the wrongdoers except in loss."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec22/img/c5.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec22/img/s5.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

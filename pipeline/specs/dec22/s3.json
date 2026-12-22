@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec22/a3.mp3",
+ "out": "/root/work/dec22/out/v3.mp4",
+ "surah_en": "Al-Furqan",
+ "surah_ar": "الفرقان",
+ "ref": "25:58",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Rely on the One who never dies",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.0,
+   "ar": "وَتَوَكَّلْ عَلَى ٱلْحَىِّ ٱلَّذِى لَا يَمُوتُ وَسَبِّحْ بِحَمْدِهِۦ",
+   "en": "And rely upon the Ever-Living who does not die, and exalt [Allah] with His praise."
+  },
+  {
+   "start": 6.0,
+   "end": 11.3,
+   "ar": "وَكَفَىٰ بِهِۦ بِذُنُوبِ عِبَادِهِۦ خَبِيرًا",
+   "en": "And sufficient is He to be, with the sins of His servants, [fully] Aware."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec22/img/c3.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec22/img/s3.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

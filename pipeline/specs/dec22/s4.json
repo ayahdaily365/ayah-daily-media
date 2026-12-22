@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec22/a4.mp3",
+ "out": "/root/work/dec22/out/v4.mp4",
+ "surah_en": "An-Nahl",
+ "surah_ar": "النحل",
+ "ref": "16:41-42",
+ "reciter_en": "Fares Abbad",
+ "hook": "Wronged and forced to leave?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.2,
+   "ar": "وَٱلَّذِينَ هَاجَرُوا۟ فِى ٱللَّهِ مِنۢ بَعْدِ مَا ظُلِمُوا۟",
+   "en": "And those who emigrated for [the cause of] Allah after they had been wronged -"
+  },
+  {
+   "start": 5.2,
+   "end": 9.3,
+   "ar": "لَنُبَوِّئَنَّهُمْ فِى ٱلدُّنْيَا حَسَنَةً",
+   "en": "We will surely settle them in this world in a good place;"
+  },
+  {
+   "start": 9.3,
+   "end": 15.96,
+   "ar": "وَلَأَجْرُ ٱلْـَٔاخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا۟ يَعْلَمُونَ",
+   "en": "but the reward of the Hereafter is greater, if only they could know."
+  },
+  {
+   "start": 15.96,
+   "end": 22.2,
+   "ar": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+   "en": "[They are] those who endured patiently and upon their Lord relied."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec22/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec22/img/s4.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
