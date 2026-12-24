@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec23/a2.mp3",
+ "out": "/root/work/dec23/out/v2.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:10",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Mocked for your faith?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.8,
+   "ar": "وَلَقَدِ ٱسْتُهْزِئَ بِرُسُلٍ مِّن قَبْلِكَ",
+   "en": "And already were messengers ridiculed before you,"
+  },
+  {
+   "start": 4.8,
+   "end": 16.3,
+   "ar": "فَحَاقَ بِٱلَّذِينَ سَخِرُوا۟ مِنْهُم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+   "en": "but those who mocked them were enveloped by that which they used to ridicule."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec23/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec23/img/s2.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

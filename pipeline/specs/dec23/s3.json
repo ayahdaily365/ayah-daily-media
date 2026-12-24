@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec23/a3.mp3",
+ "out": "/root/work/dec23/out/v3.mp4",
+ "surah_en": "An-Nisa",
+ "surah_ar": "النساء",
+ "ref": "4:104",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "If you are hurting...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.4,
+   "ar": "وَلَا تَهِنُوا۟ فِى ٱبْتِغَآءِ ٱلْقَوْمِ",
+   "en": "And do not weaken in pursuit of the enemy."
+  },
+  {
+   "start": 4.4,
+   "end": 11.6,
+   "ar": "إِن تَكُونُوا۟ تَأْلَمُونَ فَإِنَّهُمْ يَأْلَمُونَ كَمَا تَأْلَمُونَ",
+   "en": "If you should be suffering - so are they suffering as you are suffering,"
+  },
+  {
+   "start": 11.6,
+   "end": 16.4,
+   "ar": "وَتَرْجُونَ مِنَ ٱللَّهِ مَا لَا يَرْجُونَ",
+   "en": "but you expect from Allah that which they expect not."
+  },
+  {
+   "start": 16.4,
+   "end": 21.4,
+   "ar": "وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+   "en": "And Allah is ever Knowing and Wise."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec23/img/c3.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec23/img/s3.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

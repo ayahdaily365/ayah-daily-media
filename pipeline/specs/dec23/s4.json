@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec23/a4.mp3",
+ "out": "/root/work/dec23/out/v4.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:150-151",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Allah is your protector",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.3,
+   "ar": "بَلِ ٱللَّهُ مَوْلَىٰكُمْ ۖ وَهُوَ خَيْرُ ٱلنَّـٰصِرِينَ",
+   "en": "But Allah is your protector, and He is the best of helpers."
+  },
+  {
+   "start": 6.3,
+   "end": 10.2,
+   "ar": "سَنُلْقِى فِى قُلُوبِ ٱلَّذِينَ كَفَرُوا۟ ٱلرُّعْبَ",
+   "en": "We will cast terror into the hearts of those who disbelieve"
+  },
+  {
+   "start": 10.2,
+   "end": 16.9,
+   "ar": "بِمَآ أَشْرَكُوا۟ بِٱللَّهِ مَا لَمْ يُنَزِّلْ بِهِۦ سُلْطَـٰنًا",
+   "en": "for what they have associated with Allah of which He had not sent down [any] authority."
+  },
+  {
+   "start": 16.9,
+   "end": 25.9,
+   "ar": "وَمَأْوَىٰهُمُ ٱلنَّارُ ۚ وَبِئْسَ مَثْوَى ٱلظَّـٰلِمِينَ",
+   "en": "And their refuge will be the Fire, and wretched is the residence of the wrongdoers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec23/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec23/img/s4.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

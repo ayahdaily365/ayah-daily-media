@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec23/a5.mp3",
+ "out": "/root/work/dec23/out/v5.mp4",
+ "surah_en": "Az-Zukhruf",
+ "surah_ar": "الزخرف",
+ "ref": "43:76",
+ "reciter_en": "Minshawi (Mujawwad)",
+ "hook": "Who really wronged them?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.1,
+   "ar": "وَمَا ظَلَمْنَـٰهُمْ",
+   "en": "And We did not wrong them,"
+  },
+  {
+   "start": 3.1,
+   "end": 14.8,
+   "ar": "وَلَـٰكِن كَانُوا۟ هُمُ ٱلظَّـٰلِمِينَ",
+   "en": "but it was they who were the wrongdoers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec23/img/c5.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec23/img/s5.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}

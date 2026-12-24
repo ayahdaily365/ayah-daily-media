@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec23/a1.mp3",
+ "out": "/root/work/dec23/out/v1.mp4",
+ "surah_en": "Al-Anfal",
+ "surah_ar": "الأنفال",
+ "ref": "8:40",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "When everyone turns away",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.85,
+   "ar": "وَإِن تَوَلَّوْا۟ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَوْلَىٰكُمْ",
+   "en": "But if they turn away - then know that Allah is your protector."
+  },
+  {
+   "start": 5.85,
+   "end": 10.9,
+   "ar": "نِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
+   "en": "Excellent is the protector, and excellent is the helper."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec23/img/c1.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec23/img/s1.jpg",
+   "start": 7.0,
+   "end": 30,
+   "move": "out"
+  }
+ ]
+}
