@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec24/a5.mp3",
+ "out": "/root/work/dec24/out/v5.mp4",
+ "surah_en": "Al-Qari'ah",
+ "surah_ar": "القارعة",
+ "ref": "101:1-5",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "The Day that strikes",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.1,
+   "ar": "ٱلْقَارِعَةُ   مَا ٱلْقَارِعَةُ",
+   "en": "The Striking Calamity - What is the Striking Calamity?"
+  },
+  {
+   "start": 5.1,
+   "end": 11.4,
+   "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+   "en": "And what can make you know what is the Striking Calamity?"
+  },
+  {
+   "start": 11.4,
+   "end": 19.3,
+   "ar": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+   "en": "It is the Day when people will be like moths, dispersed,"
+  },
+  {
+   "start": 19.3,
+   "end": 26.8,
+   "ar": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+   "en": "And the mountains will be like wool, fluffed up."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec24/img/c5.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec24/img/t8.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

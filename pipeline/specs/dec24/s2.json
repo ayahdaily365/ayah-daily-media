@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec24/a2.mp3",
+ "out": "/root/work/dec24/out/v2.mp4",
+ "surah_en": "Fussilat",
+ "surah_ar": "فصلت",
+ "ref": "41:46",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "Allah wrongs no one",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.8,
+   "ar": "مَّنْ عَمِلَ صَـٰلِحًا فَلِنَفْسِهِۦ",
+   "en": "Whoever does righteousness - it is for his own soul;"
+  },
+  {
+   "start": 4.8,
+   "end": 8.95,
+   "ar": "وَمَنْ أَسَآءَ فَعَلَيْهَا",
+   "en": "and whoever does evil does so against it."
+  },
+  {
+   "start": 8.95,
+   "end": 13.2,
+   "ar": "وَمَا رَبُّكَ بِظَلَّـٰمٍ لِّلْعَبِيدِ",
+   "en": "And your Lord is not ever unjust to His servants."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec24/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec24/img/t7.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

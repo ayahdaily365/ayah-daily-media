@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec24/a4.mp3",
+ "out": "/root/work/dec24/out/v4.mp4",
+ "surah_en": "Al-A'raf",
+ "surah_ar": "الأعراف",
+ "ref": "7:137",
+ "reciter_en": "Fares Abbad",
+ "hook": "For the oppressed",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.3,
+   "ar": "وَأَوْرَثْنَا ٱلْقَوْمَ ٱلَّذِينَ كَانُوا۟ يُسْتَضْعَفُونَ مَشَـٰرِقَ ٱلْأَرْضِ وَمَغَـٰرِبَهَا ٱلَّتِى بَـٰرَكْنَا فِيهَا",
+   "en": "And We caused the people who had been oppressed to inherit the eastern regions of the land and the western ones, which We had blessed."
+  },
+  {
+   "start": 10.3,
+   "end": 19.3,
+   "ar": "وَتَمَّتْ كَلِمَتُ رَبِّكَ ٱلْحُسْنَىٰ عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ بِمَا صَبَرُوا۟",
+   "en": "And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured."
+  },
+  {
+   "start": 19.3,
+   "end": 27.6,
+   "ar": "وَدَمَّرْنَا مَا كَانَ يَصْنَعُ فِرْعَوْنُ وَقَوْمُهُۥ وَمَا كَانُوا۟ يَعْرِشُونَ",
+   "en": "And We destroyed all that Pharaoh and his people were producing and what they had been building."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec24/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec24/img/t3.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec24/a1.mp3",
+ "out": "/root/work/dec24/out/v1.mp4",
+ "surah_en": "Yunus",
+ "surah_ar": "يونس",
+ "ref": "10:107",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "When the pain won't leave",
+ "segments": [
+  {
+   "start": 0,
+   "end": 9.05,
+   "ar": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ",
+   "en": "And if Allah should touch you with adversity, there is no remover of it except Him;"
+  },
+  {
+   "start": 9.05,
+   "end": 15.3,
+   "ar": "وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَآدَّ لِفَضْلِهِۦ",
+   "en": "and if He intends for you good, then there is no repeller of His bounty."
+  },
+  {
+   "start": 15.3,
+   "end": 21.6,
+   "ar": "يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ",
+   "en": "He causes it to reach whom He wills of His servants."
+  },
+  {
+   "start": 21.6,
+   "end": 30.3,
+   "ar": "وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+   "en": "And He is the Forgiving, the Merciful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec24/img/c1.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec24/img/t0.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

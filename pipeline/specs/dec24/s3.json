@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec24/a3.mp3",
+ "out": "/root/work/dec24/out/v3.mp4",
+ "surah_en": "Al-Inshiqaq",
+ "surah_ar": "الانشقاق",
+ "ref": "84:6",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Tired of struggling?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.48,
+   "ar": "يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ",
+   "en": "O mankind,"
+  },
+  {
+   "start": 4.48,
+   "end": 11.0,
+   "ar": "إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَـٰقِيهِ",
+   "en": "indeed you are laboring toward your Lord with great exertion and will meet it."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec24/img/c3.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec24/img/t5.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}
