@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec25/a2.mp3",
+ "out": "/root/work/dec25/out/v2.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:33",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "When their words hurt you",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.85,
+   "ar": "قَدْ نَعْلَمُ إِنَّهُۥ لَيَحْزُنُكَ ٱلَّذِى يَقُولُونَ ۖ",
+   "en": "We know that you, [O Muhammad], are saddened by what they say."
+  },
+  {
+   "start": 6.85,
+   "end": 11.2,
+   "ar": "فَإِنَّهُمْ لَا يُكَذِّبُونَكَ",
+   "en": "And indeed, they do not call you untruthful,"
+  },
+  {
+   "start": 11.2,
+   "end": 18.68,
+   "ar": "وَلَـٰكِنَّ ٱلظَّـٰلِمِينَ بِـَٔايَـٰتِ ٱللَّهِ يَجْحَدُونَ",
+   "en": "but it is the verses of Allah that the wrongdoers reject."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec25/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec25/img/s2.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

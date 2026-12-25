@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec25/a1.mp3",
+ "out": "/root/work/dec25/out/v1.mp4",
+ "surah_en": "Ash-Shu'ara",
+ "surah_ar": "الشعراء",
+ "ref": "26:205-207",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Their luxury won't save them",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.05,
+   "ar": "أَفَرَءَيْتَ إِن مَّتَّعْنَـٰهُمْ سِنِينَ",
+   "en": "Then have you considered if We gave them enjoyment for years"
+  },
+  {
+   "start": 5.05,
+   "end": 11.4,
+   "ar": "ثُمَّ جَآءَهُم مَّا كَانُوا۟ يُوعَدُونَ",
+   "en": "And then there came to them that which they were promised?"
+  },
+  {
+   "start": 11.4,
+   "end": 18.07,
+   "ar": "مَآ أَغْنَىٰ عَنْهُم مَّا كَانُوا۟ يُمَتَّعُونَ",
+   "en": "They would not be availed by the enjoyment with which they were provided."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec25/img/c1.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec25/img/s1.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

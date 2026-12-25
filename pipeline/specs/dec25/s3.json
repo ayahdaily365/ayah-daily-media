@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec25/a3.mp3",
+ "out": "/root/work/dec25/out/v3.mp4",
+ "surah_en": "Ad-Dukhan",
+ "surah_ar": "الدخان",
+ "ref": "44:25-27",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "All they left behind",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.75,
+   "ar": "كَمْ تَرَكُوا۟ مِن جَنَّـٰتٍ وَعُيُونٍ",
+   "en": "How much they left behind of gardens and springs"
+  },
+  {
+   "start": 7.75,
+   "end": 13.2,
+   "ar": "وَزُرُوعٍ وَمَقَامٍ كَرِيمٍ",
+   "en": "And crops and noble sites"
+  },
+  {
+   "start": 13.2,
+   "end": 19.1,
+   "ar": "وَنَعْمَةٍ كَانُوا۟ فِيهَا فَـٰكِهِينَ",
+   "en": "And comfort wherein they were amused."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec25/img/r4.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec25/img/s3.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

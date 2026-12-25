@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec25/a4.mp3",
+ "out": "/root/work/dec25/out/v4.mp4",
+ "surah_en": "Hud",
+ "surah_ar": "هود",
+ "ref": "11:117",
+ "reciter_en": "Minshawi (Mujawwad)",
+ "hook": "Allah is never unjust",
+ "segments": [
+  {
+   "start": 0,
+   "end": 9.7,
+   "ar": "وَمَا كَانَ رَبُّكَ لِيُهْلِكَ ٱلْقُرَىٰ بِظُلْمٍ",
+   "en": "And your Lord would not have destroyed the cities unjustly"
+  },
+  {
+   "start": 9.7,
+   "end": 18.9,
+   "ar": "وَأَهْلُهَا مُصْلِحُونَ",
+   "en": "while their people were reformers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec25/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec25/img/s4.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

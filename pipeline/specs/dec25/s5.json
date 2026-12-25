@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec25/a5.mp3",
+ "out": "/root/work/dec25/out/v5.mp4",
+ "surah_en": "Al-Hadid",
+ "surah_ar": "الحديد",
+ "ref": "57:22",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "It was already written",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.22,
+   "ar": "مَآ أَصَابَ مِن مُّصِيبَةٍ فِى ٱلْأَرْضِ وَلَا فِىٓ أَنفُسِكُمْ",
+   "en": "No disaster strikes upon the earth or among yourselves"
+  },
+  {
+   "start": 7.22,
+   "end": 14.0,
+   "ar": "إِلَّا فِى كِتَـٰبٍ مِّن قَبْلِ أَن نَّبْرَأَهَآ ۚ",
+   "en": "except that it is in a register before We bring it into being."
+  },
+  {
+   "start": 14.0,
+   "end": 17.66,
+   "ar": "إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ",
+   "en": "Indeed that, for Allah, is easy."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec25/img/c5.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec25/img/s5.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}
