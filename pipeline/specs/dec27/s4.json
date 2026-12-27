@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec27/a4.mp3",
+ "out": "/root/work/dec27/out/v4.mp4",
+ "surah_en": "Ghafir",
+ "surah_ar": "غافر",
+ "ref": "40:16",
+ "reciter_en": "Fares Abbad",
+ "hook": "Nothing will be hidden",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.4,
+   "ar": "يَوْمَ هُم بَـٰرِزُونَ",
+   "en": "The Day they come forth"
+  },
+  {
+   "start": 3.4,
+   "end": 7.9,
+   "ar": "لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ",
+   "en": "nothing concerning them will be concealed from Allah."
+  },
+  {
+   "start": 7.9,
+   "end": 10.7,
+   "ar": "لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ",
+   "en": "To whom belongs [all] sovereignty this Day?"
+  },
+  {
+   "start": 10.7,
+   "end": 15.5,
+   "ar": "لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ",
+   "en": "To Allah, the One, the Prevailing."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec27/img/r4d.jpg",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec27/img/s4.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

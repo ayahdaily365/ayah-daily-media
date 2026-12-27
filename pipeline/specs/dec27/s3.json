@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec27/a3.mp3",
+ "out": "/root/work/dec27/out/v3.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:26",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "Every throne has an Owner",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.6,
+   "ar": "قُلِ ٱللَّهُمَّ مَـٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ",
+   "en": "Say, \"O Allah, Owner of Sovereignty, You give sovereignty to whom You will"
+  },
+  {
+   "start": 6.6,
+   "end": 15.0,
+   "ar": "وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ",
+   "en": "and You take sovereignty away from whom You will."
+  },
+  {
+   "start": 15.0,
+   "end": 22.0,
+   "ar": "وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ",
+   "en": "You honor whom You will and You humble whom You will."
+  },
+  {
+   "start": 22.0,
+   "end": 27.7,
+   "ar": "بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+   "en": "In Your hand is [all] good. Indeed, You are over all things competent.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec27/img/c3.mp4",
+   "start": 0,
+   "end": 6.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec27/img/s3.jpg",
+   "start": 6.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}

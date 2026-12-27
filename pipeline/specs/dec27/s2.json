@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec27/a2.mp3",
+ "out": "/root/work/dec27/out/v2.mp4",
+ "surah_en": "Al-Qalam",
+ "surah_ar": "القلم",
+ "ref": "68:44-45",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Their delay is not freedom",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.3,
+   "ar": "فَذَرْنِى وَمَن يُكَذِّبُ بِهَـٰذَا ٱلْحَدِيثِ",
+   "en": "So leave Me with whoever denies this statement."
+  },
+  {
+   "start": 5.3,
+   "end": 10.2,
+   "ar": "سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ",
+   "en": "We will progressively lead them [to punishment] from where they do not know."
+  },
+  {
+   "start": 10.2,
+   "end": 11.9,
+   "ar": "وَأُمْلِى لَهُمْ",
+   "en": "And I will give them time."
+  },
+  {
+   "start": 11.9,
+   "end": 15.6,
+   "ar": "إِنَّ كَيْدِى مَتِينٌ",
+   "en": "Indeed, My plan is firm."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec27/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec27/img/s2.jpg",
+   "start": 7.0,
+   "end": 31,
+   "move": "out"
+  }
+ ]
+}
