@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec28/a2.mp3",
+ "out": "/root/work/dec28/out/v2.mp4",
+ "surah_en": "Ash-Shura",
+ "surah_ar": "الشورى",
+ "ref": "42:40",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "Can you forgive them?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.2,
+   "ar": "وَجَزَٰٓؤُا۟ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا",
+   "en": "And the retribution for an evil act is an evil one like it,"
+  },
+  {
+   "start": 7.2,
+   "end": 13.35,
+   "ar": "فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ",
+   "en": "but whoever pardons and makes reconciliation, his reward is from Allah."
+  },
+  {
+   "start": 13.35,
+   "end": 18.1,
+   "ar": "إِنَّهُۥ لَا يُحِبُّ ٱلظَّـٰلِمِينَ",
+   "en": "Indeed, He does not like wrongdoers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec28/img/c2.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec28/img/s2.jpg",
+   "start": 7.0,
+   "end": 19.1,
+   "move": "out"
+  }
+ ]
+}

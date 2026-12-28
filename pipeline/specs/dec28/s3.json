@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec28/a3.mp3",
+ "out": "/root/work/dec28/out/v3.mp4",
+ "surah_en": "An-Nisa",
+ "surah_ar": "النساء",
+ "ref": "4:110",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Wronged yourself?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 11.1,
+   "ar": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ",
+   "en": "And whoever does a wrong or wrongs himself"
+  },
+  {
+   "start": 11.1,
+   "end": 19.25,
+   "ar": "ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا",
+   "en": "but then seeks forgiveness of Allah will find Allah Forgiving and Merciful."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec28/img/c3.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec28/img/s3.jpg",
+   "start": 7.0,
+   "end": 20.25,
+   "move": "out"
+  }
+ ]
+}

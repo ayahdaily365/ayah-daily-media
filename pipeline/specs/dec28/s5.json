@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec28/a5.mp3",
+ "out": "/root/work/dec28/out/v5.mp4",
+ "surah_en": "Ya-Sin",
+ "surah_ar": "يس",
+ "ref": "36:54",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "No soul will be wronged",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.0,
+   "ar": "فَٱلْيَوْمَ لَا تُظْلَمُ نَفْسٌ شَيْـًٔا",
+   "en": "So today no soul will be wronged at all,"
+  },
+  {
+   "start": 7.0,
+   "end": 13.1,
+   "ar": "وَلَا تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ",
+   "en": "and you will not be recompensed except for what you used to do."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec28/img/c5.mp4",
+   "start": 0,
+   "end": 6.55,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec28/img/s5.jpg",
+   "start": 6.55,
+   "end": 14.1,
+   "move": "out"
+  }
+ ]
+}

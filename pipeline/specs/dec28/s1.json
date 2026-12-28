@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec28/a1.mp3",
+ "out": "/root/work/dec28/out/v1.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:18",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Falsehood never lasts",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.8,
+   "ar": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَـٰطِلِ",
+   "en": "Rather, We dash the truth upon falsehood,"
+  },
+  {
+   "start": 4.8,
+   "end": 8.35,
+   "ar": "فَيَدْمَغُهُۥ فَإِذَا هُوَ زَاهِقٌ",
+   "en": "and it destroys it, and thereupon it departs."
+  },
+  {
+   "start": 8.35,
+   "end": 13.3,
+   "ar": "وَلَكُمُ ٱلْوَيْلُ مِمَّا تَصِفُونَ",
+   "en": "And for you is destruction from that which you describe."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec28/img/c1.mp4",
+   "start": 0,
+   "end": 6.65,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec28/img/s1.jpg",
+   "start": 6.65,
+   "end": 14.3,
+   "move": "out"
+  }
+ ]
+}

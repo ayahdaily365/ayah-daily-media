@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec28/a4.mp3",
+ "out": "/root/work/dec28/out/v4.mp4",
+ "surah_en": "Ar-Rum",
+ "surah_ar": "الروم",
+ "ref": "30:47",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "His help is a promise",
+ "segments": [
+  {
+   "start": 0,
+   "end": 10.5,
+   "ar": "وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ رُسُلًا إِلَىٰ قَوْمِهِمْ",
+   "en": "And We have already sent messengers before you to their peoples,"
+  },
+  {
+   "start": 10.5,
+   "end": 19.15,
+   "ar": "فَجَآءُوهُم بِٱلْبَيِّنَـٰتِ فَٱنتَقَمْنَا مِنَ ٱلَّذِينَ أَجْرَمُوا۟",
+   "en": "and they came with clear evidences; then We took retribution from those who committed crimes,"
+  },
+  {
+   "start": 19.15,
+   "end": 25.8,
+   "ar": "وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ",
+   "en": "and incumbent upon Us was support of the believers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec28/img/c4.mp4",
+   "start": 0,
+   "end": 7.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec28/img/s4.jpg",
+   "start": 7.0,
+   "end": 26.8,
+   "move": "out"
+  }
+ ]
+}
