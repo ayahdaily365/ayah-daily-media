@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec29/a5.mp3",
+ "out": "/root/work/dec29/out/v5.mp4",
+ "surah_en": "Al-Isra",
+ "surah_ar": "الإسراء",
+ "ref": "17:80",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "A du'a for every new beginning",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.46,
+   "ar": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍ",
+   "en": "And say, \"My Lord, cause me to enter a sound entrance"
+  },
+  {
+   "start": 3.46,
+   "end": 6.48,
+   "ar": "وَأَخْرِجْنِى مُخْرَجَ صِدْقٍ",
+   "en": "and to exit a sound exit"
+  },
+  {
+   "start": 6.48,
+   "end": 15.55,
+   "ar": "وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَـٰنًا نَّصِيرًا",
+   "en": "and grant me from Yourself a supporting authority.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec29/img/c5.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec29/img/t9d.jpg",
+   "start": 7.5,
+   "end": 16.55,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "audio": "/root/work/dec29/a3.mp3",
+ "out": "/root/work/dec29/out/v3.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:186",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Why is life testing you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.24,
+   "ar": "لَتُبْلَوُنَّ فِىٓ أَمْوَٰلِكُمْ وَأَنفُسِكُمْ",
+   "en": "You will surely be tested in your possessions and in yourselves."
+  },
+  {
+   "start": 6.24,
+   "end": 12.54,
+   "ar": "وَلَتَسْمَعُنَّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ مِن قَبْلِكُمْ",
+   "en": "And you will surely hear from those who were given the Scripture before you"
+  },
+  {
+   "start": 12.54,
+   "end": 18.42,
+   "ar": "وَمِنَ ٱلَّذِينَ أَشْرَكُوٓا۟ أَذًى كَثِيرًا",
+   "en": "and from those who associate others with Allah much abuse."
+  },
+  {
+   "start": 18.42,
+   "end": 22.16,
+   "ar": "وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟",
+   "en": "But if you are patient and fear Allah,"
+  },
+  {
+   "start": 22.16,
+   "end": 27.15,
+   "ar": "فَإِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+   "en": "indeed, that is of the matters worthy of resolve."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec29/img/c3.mp4",
+   "start": 0,
+   "end": 5.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec29/img/t3.jpg",
+   "start": 5.0,
+   "end": 28.15,
+   "move": "out"
+  }
+ ]
+}

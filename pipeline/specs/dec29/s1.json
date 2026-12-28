@@ -1,0 +1,61 @@
+{
+ "audio": "/root/work/dec29/a1.mp3",
+ "out": "/root/work/dec29/out/v1.mp4",
+ "surah_en": "Al-Baqarah",
+ "surah_ar": "البقرة",
+ "ref": "2:214",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "When will Allah's help come?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.94,
+   "ar": "أَمْ حَسِبْتُمْ أَن تَدْخُلُوا۟ ٱلْجَنَّةَ",
+   "en": "Or do you think that you will enter Paradise"
+  },
+  {
+   "start": 3.94,
+   "end": 8.9,
+   "ar": "وَلَمَّا يَأْتِكُم مَّثَلُ ٱلَّذِينَ خَلَوْا۟ مِن قَبْلِكُم",
+   "en": "while such trial has not yet come to you as came to those who passed on before you?"
+  },
+  {
+   "start": 8.9,
+   "end": 16.88,
+   "ar": "مَّسَّتْهُمُ ٱلْبَأْسَآءُ وَٱلضَّرَّآءُ وَزُلْزِلُوا۟",
+   "en": "They were touched by poverty and hardship and were shaken"
+  },
+  {
+   "start": 16.88,
+   "end": 20.86,
+   "ar": "حَتَّىٰ يَقُولَ ٱلرَّسُولُ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ",
+   "en": "until even their messenger and those who believed with him said,"
+  },
+  {
+   "start": 20.86,
+   "end": 23.4,
+   "ar": "مَتَىٰ نَصْرُ ٱللَّهِ",
+   "en": "\"When is the help of Allah?\""
+  },
+  {
+   "start": 23.4,
+   "end": 29.88,
+   "ar": "أَلَآ إِنَّ نَصْرَ ٱللَّهِ قَرِيبٌ",
+   "en": "Unquestionably, the help of Allah is near."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec29/img/c1.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec29/img/t7d.jpg",
+   "start": 7.5,
+   "end": 30.88,
+   "move": "out"
+  }
+ ]
+}

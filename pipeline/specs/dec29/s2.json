@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec29/a2.mp3",
+ "out": "/root/work/dec29/out/v2.mp4",
+ "surah_en": "Al-Hajj",
+ "surah_ar": "الحج",
+ "ref": "22:60",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Were you wronged?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.74,
+   "ar": "ذَٰلِكَ وَمَنْ عَاقَبَ بِمِثْلِ مَا عُوقِبَ بِهِۦ",
+   "en": "That is so. And whoever responds to injustice with the equivalent of that with which he was harmed"
+  },
+  {
+   "start": 4.74,
+   "end": 7.86,
+   "ar": "ثُمَّ بُغِىَ عَلَيْهِ",
+   "en": "and then is tyrannized,"
+  },
+  {
+   "start": 7.86,
+   "end": 11.9,
+   "ar": "لَيَنصُرَنَّهُ ٱللَّهُ",
+   "en": "Allah will surely aid him."
+  },
+  {
+   "start": 11.9,
+   "end": 20.58,
+   "ar": "إِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٌ",
+   "en": "Indeed, Allah is Pardoning and Forgiving."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec29/img/c2.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec29/img/t5.jpg",
+   "start": 7.5,
+   "end": 21.58,
+   "move": "out"
+  }
+ ]
+}

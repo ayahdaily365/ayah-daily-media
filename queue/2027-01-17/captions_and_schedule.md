@@ -46,3 +46,21 @@ Surah Ya-Sin 36:54 · Recitation: Minshawi (Murattal)
 Every tear of the wronged is counted. Every deed is weighed.
 #Quran #QuranRecitation #DailyAyah #Akhirah #IslamicReminder
 
+
+## queue/2027-01-17/2-afternoon_al-baqarah_2-214.mp4
+**When:** Jan 17, 2027 1:30 PM
+**Title:** When Will Allah's Help Come? 🤲 Surah Al-Baqarah (2:214) | Maher Al-Muaiqly #shorts
+**Caption:**
+Or do you think that you will enter Paradise while such trial has not yet come to you as came to those who passed on before you? They were touched by poverty and hardship and were shaken until even their messenger and those who believed with him said, "When is the help of Allah?" Unquestionably, the help of Allah is near. 🤲
+Surah Al-Baqarah 2:214 · Recitation: Maher Al-Muaiqly
+If you are asking "when?", you are walking the road the best of people walked.
+#Quran #QuranRecitation #DailyAyah #Sabr #IslamicReminder
+
+## queue/2027-01-17/3-evening_al-hajj_22-60.mp4
+**When:** Jan 17, 2027 8:30 PM
+**Title:** Were You Wronged? ⚖️ Surah Al-Hajj (22:60) | Ahmed Al-Ajamy #shorts
+**Caption:**
+That is so. And whoever responds to injustice with the equivalent of that with which he was harmed and then is tyrannized, Allah will surely aid him. Indeed, Allah is Pardoning and Forgiving. ⚖️
+Surah Al-Hajj 22:60 · Recitation: Ahmed Al-Ajamy
+Those who keep oppressing you are not out of His sight.
+#Quran #QuranRecitation #DailyAyah #Justice #IslamicReminder
