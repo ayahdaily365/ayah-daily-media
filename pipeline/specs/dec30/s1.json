@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec30/a1.mp3",
+ "out": "/root/work/dec30/out/v1.mp4",
+ "surah_en": "Al-An'am",
+ "surah_ar": "الأنعام",
+ "ref": "6:44",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "When everything goes too well...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.2,
+   "ar": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦ",
+   "en": "So when they forgot that by which they had been reminded,"
+  },
+  {
+   "start": 4.2,
+   "end": 9.1,
+   "ar": "فَتَحْنَا عَلَيْهِمْ أَبْوَٰبَ كُلِّ شَىْءٍ",
+   "en": "We opened to them the doors of every [good] thing"
+  },
+  {
+   "start": 9.1,
+   "end": 19.0,
+   "ar": "حَتَّىٰٓ إِذَا فَرِحُوا۟ بِمَآ أُوتُوٓا۟",
+   "en": "until, when they rejoiced in that which they were given,"
+  },
+  {
+   "start": 19.0,
+   "end": 26.39,
+   "ar": "أَخَذْنَـٰهُم بَغْتَةً فَإِذَا هُم مُّبْلِسُونَ",
+   "en": "We seized them suddenly, and they were [then] in despair."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec30/img/c1.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec30/img/s1.jpg",
+   "start": 7.5,
+   "end": 27.39,
+   "move": "out"
+  }
+ ]
+}

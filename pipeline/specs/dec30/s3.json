@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec30/a3.mp3",
+ "out": "/root/work/dec30/out/v3.mp4",
+ "surah_en": "Al-A'raf",
+ "surah_ar": "الأعراف",
+ "ref": "7:129",
+ "reciter_en": "Abu Bakr Ash-Shaatree",
+ "hook": "Harmed before, and harmed again?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.8,
+   "ar": "قَالُوٓا۟ أُوذِينَا مِن قَبْلِ أَن تَأْتِيَنَا",
+   "en": "They said, \"We have been harmed before you came to us"
+  },
+  {
+   "start": 5.8,
+   "end": 9.4,
+   "ar": "وَمِنۢ بَعْدِ مَا جِئْتَنَا",
+   "en": "and after you have come to us.\""
+  },
+  {
+   "start": 9.4,
+   "end": 15.4,
+   "ar": "قَالَ عَسَىٰ رَبُّكُمْ أَن يُهْلِكَ عَدُوَّكُمْ",
+   "en": "He said, \"Perhaps your Lord will destroy your enemy"
+  },
+  {
+   "start": 15.4,
+   "end": 23.7,
+   "ar": "وَيَسْتَخْلِفَكُمْ فِى ٱلْأَرْضِ فَيَنظُرَ كَيْفَ تَعْمَلُونَ",
+   "en": "and grant you succession in the land and see how you will do.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec30/img/c3.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec30/img/s3.jpg",
+   "start": 7.5,
+   "end": 24.7,
+   "move": "out"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec30/a5.mp3",
+ "out": "/root/work/dec30/out/v5.mp4",
+ "surah_en": "Qaf",
+ "surah_ar": "ق",
+ "ref": "50:39-40",
+ "reciter_en": "Maher Al-Muaiqly",
+ "hook": "Hurt by what they say?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 4.25,
+   "ar": "فَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ",
+   "en": "So be patient over what they say and exalt [Allah] with praise of your Lord"
+  },
+  {
+   "start": 4.25,
+   "end": 8.07,
+   "ar": "قَبْلَ طُلُوعِ ٱلشَّمْسِ وَقَبْلَ ٱلْغُرُوبِ",
+   "en": "before the rising of the sun and before its setting,"
+  },
+  {
+   "start": 8.07,
+   "end": 12.83,
+   "ar": "وَمِنَ ٱلَّيْلِ فَسَبِّحْهُ وَأَدْبَـٰرَ ٱلسُّجُودِ",
+   "en": "And in part of the night exalt Him and after prostration."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec30/img/c5.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec30/img/s5.jpg",
+   "start": 7.5,
+   "end": 13.83,
+   "move": "out"
+  }
+ ]
+}

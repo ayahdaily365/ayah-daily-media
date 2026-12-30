@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec30/a4.mp3",
+ "out": "/root/work/dec30/out/v4.mp4",
+ "surah_en": "Ar-Rahman",
+ "surah_ar": "الرحمن",
+ "ref": "55:26-27",
+ "reciter_en": "Minshawi (Mujawwad)",
+ "hook": "Everything you fear will end.",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.48,
+   "ar": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
+   "en": "Everyone upon it will perish,"
+  },
+  {
+   "start": 6.48,
+   "end": 11.0,
+   "ar": "وَيَبْقَىٰ وَجْهُ رَبِّكَ",
+   "en": "And there will remain the Face of your Lord,"
+  },
+  {
+   "start": 11.0,
+   "end": 20.35,
+   "ar": "ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
+   "en": "Owner of Majesty and Honor."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec30/img/c4.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec30/img/s4.jpg",
+   "start": 7.5,
+   "end": 21.35,
+   "move": "out"
+  }
+ ]
+}
