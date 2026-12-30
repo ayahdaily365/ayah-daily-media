@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec31/a1.mp3",
+ "out": "/root/work/dec31/out/v1.mp4",
+ "surah_en": "Yunus",
+ "surah_ar": "يونس",
+ "ref": "10:57",
+ "reciter_en": "Fares Abbad",
+ "hook": "For the heart that feels heavy...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 7.55,
+   "ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ",
+   "en": "O mankind, there has come to you instruction from your Lord"
+  },
+  {
+   "start": 7.55,
+   "end": 11.0,
+   "ar": "وَشِفَآءٌ لِّمَا فِى ٱلصُّدُورِ",
+   "en": "and healing for what is in the breasts"
+  },
+  {
+   "start": 11.0,
+   "end": 16.3,
+   "ar": "وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+   "en": "and guidance and mercy for the believers."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec31/img/c1.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec31/img/s1.jpg",
+   "start": 7.5,
+   "end": 17.3,
+   "move": "out"
+  }
+ ]
+}

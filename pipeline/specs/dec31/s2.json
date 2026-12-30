@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/dec31/a2.mp3",
+ "out": "/root/work/dec31/out/v2.mp4",
+ "surah_en": "Al-Qasas",
+ "surah_ar": "القصص",
+ "ref": "28:4",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Every tyrant thinks he will last...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 5.1,
+   "ar": "إِنَّ فِرْعَوْنَ عَلَا فِى ٱلْأَرْضِ وَجَعَلَ أَهْلَهَا شِيَعًا",
+   "en": "Indeed, Pharaoh exalted himself in the land and made its people into factions,"
+  },
+  {
+   "start": 5.1,
+   "end": 13.5,
+   "ar": "يَسْتَضْعِفُ طَآئِفَةً مِّنْهُمْ",
+   "en": "oppressing a sector among them,"
+  },
+  {
+   "start": 13.5,
+   "end": 19.5,
+   "ar": "يُذَبِّحُ أَبْنَآءَهُمْ وَيَسْتَحْىِۦ نِسَآءَهُمْ",
+   "en": "slaughtering their [newborn] sons and keeping their females alive."
+  },
+  {
+   "start": 19.5,
+   "end": 24.36,
+   "ar": "إِنَّهُۥ كَانَ مِنَ ٱلْمُفْسِدِينَ",
+   "en": "Indeed, he was of the corrupters."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec31/img/c2.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec31/img/s2.jpg",
+   "start": 7.5,
+   "end": 25.36,
+   "move": "out"
+  }
+ ]
+}

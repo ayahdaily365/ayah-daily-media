@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec31/a3.mp3",
+ "out": "/root/work/dec31/out/v3.mp4",
+ "surah_en": "An-Naml",
+ "surah_ar": "النمل",
+ "ref": "27:52",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Where are the oppressors now?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.45,
+   "ar": "فَتِلْكَ بُيُوتُهُمْ خَاوِيَةًۢ بِمَا ظَلَمُوٓا۟",
+   "en": "So those are their houses, desolate because of the wrong they had done."
+  },
+  {
+   "start": 6.45,
+   "end": 13.95,
+   "ar": "إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّقَوْمٍ يَعْلَمُونَ",
+   "en": "Indeed in that is a sign for people who know."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec31/img/c3.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec31/img/s3.jpg",
+   "start": 7.5,
+   "end": 14.95,
+   "move": "out"
+  }
+ ]
+}

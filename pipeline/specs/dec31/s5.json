@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/dec31/a5.mp3",
+ "out": "/root/work/dec31/out/v5.mp4",
+ "surah_en": "Ibrahim",
+ "surah_ar": "إبراهيم",
+ "ref": "14:48",
+ "reciter_en": "Minshawi (Murattal)",
+ "hook": "This world will not stay the same...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.85,
+   "ar": "يَوْمَ تُبَدَّلُ ٱلْأَرْضُ غَيْرَ ٱلْأَرْضِ وَٱلسَّمَـٰوَٰتُ",
+   "en": "On the Day the earth will be replaced by another earth, and the heavens [as well],"
+  },
+  {
+   "start": 6.85,
+   "end": 13.15,
+   "ar": "وَبَرَزُوا۟ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ",
+   "en": "and they will come out before Allah, the One, the Prevailing."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec31/img/c5.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec31/img/s5.jpg",
+   "start": 7.5,
+   "end": 14.15,
+   "move": "out"
+  }
+ ]
+}

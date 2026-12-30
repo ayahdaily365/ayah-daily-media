@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/dec31/a4.mp3",
+ "out": "/root/work/dec31/out/v4.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:84",
+ "reciter_en": "Saad Al-Ghamdi",
+ "hook": "He hears the one in pain...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.4,
+   "ar": "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ",
+   "en": "So We responded to him and removed what afflicted him of adversity."
+  },
+  {
+   "start": 6.4,
+   "end": 11.5,
+   "ar": "وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ",
+   "en": "And We gave him [back] his family and the like thereof with them"
+  },
+  {
+   "start": 11.5,
+   "end": 21.84,
+   "ar": "رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ",
+   "en": "as mercy from Us and a reminder for the worshippers [of Allah]."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/dec31/img/c4.mp4",
+   "start": 0,
+   "end": 7.5,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/dec31/img/s4.jpg",
+   "start": 7.5,
+   "end": 22.84,
+   "move": "out"
+  }
+ ]
+}
