@@ -46,3 +46,21 @@ Surah Ibrahim 14:48 · Recitation: Minshawi (Murattal)
 Every oppressor will stand before Him. Nothing stays hidden.
 #Quran #QuranRecitation #DailyAyah #Akhirah #IslamicReminder
 
+
+## queue/2027-01-22/2-afternoon_al-anbiya_21-87.mp4
+**When:** Jan 22, 2027 1:30 PM
+**Title:** Calling Him From Your Darkest Place? 🤲 Surah Al-Anbiya (21:87) | Yasser Al-Dosari #shorts
+**Caption:**
+And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers." 🤲
+Surah Al-Anbiya 21:87 · Recitation: Yasser Al-Dosari
+No darkness is too deep for Him to hear you.
+#Quran #QuranRecitation #DailyAyah #Dua #IslamicReminder
+
+## queue/2027-01-22/3-evening_ali-imran_3-108.mp4
+**When:** Jan 22, 2027 8:30 PM
+**Title:** Allah Never Wants Injustice for You ⚖️ Surah Ali 'Imran (3:108) | Nasser Al-Qatami #shorts
+**Caption:**
+These are the verses of Allah. We recite them to you in truth; and Allah wants no injustice to the worlds. ⚖️
+Surah Ali 'Imran 3:108 · Recitation: Nasser Al-Qatami
+If you were wronged, know that your Lord is never unjust.
+#Quran #QuranRecitation #DailyAyah #Justice #IslamicReminder
