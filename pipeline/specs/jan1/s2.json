@@ -1,0 +1,37 @@
+{
+ "audio": "/root/work/jan1/a2.mp3",
+ "out": "/root/work/jan1/out/v2.mp4",
+ "surah_en": "Ali 'Imran",
+ "surah_ar": "آل عمران",
+ "ref": "3:108",
+ "reciter_en": "Nasser Al-Qatami",
+ "hook": "Allah never wants injustice for you",
+ "segments": [
+  {
+   "start": 0,
+   "end": 6.0,
+   "ar": "تِلْكَ ءَايَـٰتُ ٱللَّهِ نَتْلُوهَا عَلَيْكَ بِٱلْحَقِّ",
+   "en": "These are the verses of Allah. We recite them to you in truth;"
+  },
+  {
+   "start": 6.0,
+   "end": 13.75,
+   "ar": "وَمَا ٱللَّهُ يُرِيدُ ظُلْمًا لِّلْعَـٰلَمِينَ",
+   "en": "and Allah wants no injustice to the worlds."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/jan1/img/c2.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/jan1/img/s2.jpg",
+   "start": 8.0,
+   "end": 14.75,
+   "move": "out"
+  }
+ ]
+}

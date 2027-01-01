@@ -1,0 +1,55 @@
+{
+ "audio": "/root/work/jan1/a1.mp3",
+ "out": "/root/work/jan1/out/v1.mp4",
+ "surah_en": "Al-Anbiya",
+ "surah_ar": "الأنبياء",
+ "ref": "21:87",
+ "reciter_en": "Yasser Al-Dosari",
+ "hook": "Calling Him from your darkest place?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.9,
+   "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا",
+   "en": "And [mention] the man of the fish, when he went off in anger"
+  },
+  {
+   "start": 3.9,
+   "end": 8.5,
+   "ar": "فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ",
+   "en": "and thought that We would not decree [anything] upon him."
+  },
+  {
+   "start": 8.5,
+   "end": 12.9,
+   "ar": "فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ",
+   "en": "And he called out within the darknesses,"
+  },
+  {
+   "start": 12.9,
+   "end": 20.1,
+   "ar": "أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ",
+   "en": "\"There is no deity except You;"
+  },
+  {
+   "start": 20.1,
+   "end": 29.3,
+   "ar": "سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+   "en": "exalted are You. Indeed, I have been of the wrongdoers.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/jan1/img/c1.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/jan1/img/s1.jpg",
+   "start": 8.0,
+   "end": 30.3,
+   "move": "out"
+  }
+ ]
+}

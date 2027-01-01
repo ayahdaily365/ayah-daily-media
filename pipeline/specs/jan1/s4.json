@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/jan1/a4.mp3",
+ "out": "/root/work/jan1/out/v4.mp4",
+ "surah_en": "Qaf",
+ "surah_ar": "ق",
+ "ref": "50:28-29",
+ "reciter_en": "Fares Abbad",
+ "hook": "No excuses on that Day...",
+ "segments": [
+  {
+   "start": 0,
+   "end": 2.6,
+   "ar": "قَالَ لَا تَخْتَصِمُوا۟ لَدَىَّ",
+   "en": "[Allah] will say, \"Do not dispute before Me,"
+  },
+  {
+   "start": 2.6,
+   "end": 7.6,
+   "ar": "وَقَدْ قَدَّمْتُ إِلَيْكُم بِٱلْوَعِيدِ",
+   "en": "while I had already presented to you the warning."
+  },
+  {
+   "start": 7.6,
+   "end": 10.7,
+   "ar": "مَا يُبَدَّلُ ٱلْقَوْلُ لَدَىَّ",
+   "en": "The word will not be changed with Me,"
+  },
+  {
+   "start": 10.7,
+   "end": 16.6,
+   "ar": "وَمَآ أَنَا۠ بِظَلَّـٰمٍ لِّلْعَبِيدِ",
+   "en": "and never will I be unjust to the servants.\""
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/jan1/img/c4.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/jan1/img/s4.jpg",
+   "start": 8.0,
+   "end": 17.6,
+   "move": "out"
+  }
+ ]
+}

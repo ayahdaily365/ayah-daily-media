@@ -1,0 +1,43 @@
+{
+ "audio": "/root/work/jan1/a3.mp3",
+ "out": "/root/work/jan1/out/v3.mp4",
+ "surah_en": "An-Nisa",
+ "surah_ar": "النساء",
+ "ref": "4:147",
+ "reciter_en": "Muhammad Jibreel",
+ "hook": "Why would He want to punish you?",
+ "segments": [
+  {
+   "start": 0,
+   "end": 3.6,
+   "ar": "مَّا يَفْعَلُ ٱللَّهُ بِعَذَابِكُمْ",
+   "en": "What would Allah do with your punishment"
+  },
+  {
+   "start": 3.6,
+   "end": 7.5,
+   "ar": "إِن شَكَرْتُمْ وَءَامَنتُمْ",
+   "en": "if you are grateful and believe?"
+  },
+  {
+   "start": 7.5,
+   "end": 12.9,
+   "ar": "وَكَانَ ٱللَّهُ شَاكِرًا عَلِيمًا",
+   "en": "And ever is Allah Appreciative and Knowing."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/jan1/img/c3.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/jan1/img/s3.jpg",
+   "start": 8.0,
+   "end": 13.9,
+   "move": "out"
+  }
+ ]
+}

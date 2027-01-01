@@ -1,0 +1,49 @@
+{
+ "audio": "/root/work/jan1/a5.mp3",
+ "out": "/root/work/jan1/out/v5.mp4",
+ "surah_en": "Al-A'raf",
+ "surah_ar": "الأعراف",
+ "ref": "7:165",
+ "reciter_en": "Ahmed Al-Ajamy",
+ "hook": "Those who spoke up were saved",
+ "segments": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "ar": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦٓ",
+   "en": "And when they forgot that by which they had been reminded,"
+  },
+  {
+   "start": 2.8,
+   "end": 8.2,
+   "ar": "أَنجَيْنَا ٱلَّذِينَ يَنْهَوْنَ عَنِ ٱلسُّوٓءِ",
+   "en": "We saved those who had forbidden evil"
+  },
+  {
+   "start": 8.2,
+   "end": 12.6,
+   "ar": "وَأَخَذْنَا ٱلَّذِينَ ظَلَمُوا۟ بِعَذَابٍۭ بَـِٔيسٍۭ",
+   "en": "and seized those who wronged, with a wretched punishment,"
+  },
+  {
+   "start": 12.6,
+   "end": 17.4,
+   "ar": "بِمَا كَانُوا۟ يَفْسُقُونَ",
+   "en": "because they were defiantly disobeying."
+  }
+ ],
+ "scenes": [
+  {
+   "path": "/root/work/jan1/img/c5.mp4",
+   "start": 0,
+   "end": 8.0,
+   "move": "in"
+  },
+  {
+   "path": "/root/work/jan1/img/s5.jpg",
+   "start": 8.0,
+   "end": 18.4,
+   "move": "out"
+  }
+ ]
+}
